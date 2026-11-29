@@ -32,9 +32,9 @@ catalogs:
   cva:
     class-variance-authority: ^0.7.1
   dd:
-    "@d0paminedriven/fs": ^12.7.0
-    "@d0paminedriven/mimedown": ^0.9.0
-    "@d0paminedriven/pdfdown": ^0.20.0
+    "@d0paminedriven/fs": ^12.8.0
+    "@d0paminedriven/mimedown": ^0.10.0
+    "@d0paminedriven/pdfdown": ^0.22.0
   dotenv:
     dotenv: ^18.0.10
     dotenv-cli: ^11.1.0
@@ -43,7 +43,7 @@ catalogs:
     "@eslint/compat": ^2.1.1
     "@eslint/config-helpers": ^0.7.0
     "@eslint/js": ^10.0.1
-    eslint: ^10.15.0
+    eslint: ^10.16.0
     eslint-plugin-import: ^2.32.0
     eslint-plugin-import-x: ^4.18.1
     eslint-plugin-jsx-a11y: ^6.10.2
@@ -136,7 +136,7 @@ catalogs:
     "@types/react-dom": ^19.3.0
     react: ^19.3.1
     react-dom: ^19.3.1
-    react-resizable-panels: ^4.24.3
+    react-resizable-panels: ^4.27.0
     vaul: ^1.1.2
   redis:
     redis: ^6.4.0
@@ -157,13 +157,13 @@ catalogs:
     rolldown-plugin-dts: ^0.30.2
     rolldown-plugin-wasm: ^0.3.2
   sharp:
-    sharp: ^0.35.5
+    sharp: ^0.35.6
   shiki:
     "@shikijs/transformers": ^4.6.0
     shiki: ^4.6.0
   styles:
-    autoprefixer: ^10.7.0
-    postcss: ^8.5.33
+    autoprefixer: ^10.7.1
+    postcss: ^8.5.34
     postcss-import: ^17.0.1
     postcss-load-config: ^6.0.1
   swr:
@@ -202,12 +202,12 @@ catalogs:
     unist-util-remove: ^4.0.0
     unist-util-visit: ^5.2.0
   utils:
-    "@changesets/cli": ^3.0.3
+    "@changesets/cli": ^3.1.0
     husky: ^9.1.7
     wait-on: ^9.5.1
   vercel:
     "@vercel/analytics": ^2.0.1
-    "@vercel/functions": ^3.11.4
+    "@vercel/functions": ^3.12.0
   vfile:
     vfile: ^6.0.3
   vite:
