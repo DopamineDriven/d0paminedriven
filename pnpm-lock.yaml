@@ -219,11 +219,11 @@ catalogs:
       version: 0.7.1
   dd:
     '@d0paminedriven/fs':
-      specifier: ^12.9.0
-      version: 12.9.0
+      specifier: ^12.10.0
+      version: 12.10.0
     '@d0paminedriven/mimedown':
-      specifier: ^0.11.0
-      version: 0.11.0
+      specifier: ^0.13.0
+      version: 0.13.0
     '@d0paminedriven/pdfdown':
       specifier: ^0.22.0
       version: 0.22.0
@@ -272,8 +272,8 @@ catalogs:
       version: 1.9.2
   glob:
     glob:
-      specifier: ^14.0.7
-      version: 14.0.7
+      specifier: ^15.0.0
+      version: 15.0.0
   gradient:
     '@types/gradient-string':
       specifier: ^1.1.6
@@ -787,7 +787,7 @@ importers:
         version: link:../../tooling/eslint
       '@d0paminedriven/fs':
         specifier: catalog:dd
-        version: 12.9.0
+        version: 12.10.0
       '@d0paminedriven/prettier-config':
         specifier: workspace:*
         version: link:../../tooling/prettier
@@ -952,7 +952,7 @@ importers:
     dependencies:
       '@d0paminedriven/mimedown':
         specifier: catalog:dd
-        version: 0.11.0
+        version: 0.13.0
       '@d0paminedriven/pdfdown':
         specifier: catalog:dd
         version: 0.22.0
@@ -1013,7 +1013,7 @@ importers:
         version: link:../../tooling/eslint
       '@d0paminedriven/fs':
         specifier: catalog:dd
-        version: 12.9.0
+        version: 12.10.0
       '@d0paminedriven/prettier-config':
         specifier: workspace:*
         version: link:../../tooling/prettier
@@ -1073,7 +1073,7 @@ importers:
         version: link:../../tooling/eslint
       '@d0paminedriven/fs':
         specifier: catalog:dd
-        version: 12.9.0
+        version: 12.10.0
       '@d0paminedriven/prettier-config':
         specifier: workspace:*
         version: link:../../tooling/prettier
@@ -1121,7 +1121,7 @@ importers:
     dependencies:
       '@d0paminedriven/fs':
         specifier: catalog:dd
-        version: 12.9.0
+        version: 12.10.0
       '@mdx-js/react':
         specifier: catalog:mdx
         version: 3.1.1(@types/react@19.3.3)(react@19.3.1)
@@ -1261,7 +1261,7 @@ importers:
         version: link:../../tooling/eslint
       '@d0paminedriven/fs':
         specifier: catalog:dd
-        version: 12.9.0
+        version: 12.10.0
       '@d0paminedriven/prettier-config':
         specifier: workspace:*
         version: link:../../tooling/prettier
@@ -1319,7 +1319,7 @@ importers:
         version: link:../../tooling/eslint
       '@d0paminedriven/fs':
         specifier: catalog:dd
-        version: 12.9.0
+        version: 12.10.0
       '@d0paminedriven/prettier-config':
         specifier: workspace:*
         version: link:../../tooling/prettier
@@ -1415,7 +1415,7 @@ importers:
     dependencies:
       '@d0paminedriven/fs':
         specifier: catalog:dd
-        version: 12.9.0
+        version: 12.10.0
       '@inquirer/core':
         specifier: catalog:inquirer
         version: 12.1.1(@types/node@26.6.11)
@@ -1527,7 +1527,7 @@ importers:
     dependencies:
       '@d0paminedriven/fs':
         specifier: catalog:dd
-        version: 12.9.0
+        version: 12.10.0
       dotenv:
         specifier: catalog:dotenv
         version: 18.0.10
@@ -1682,7 +1682,7 @@ importers:
         version: link:../../tooling/eslint
       '@d0paminedriven/fs':
         specifier: catalog:dd
-        version: 12.9.0
+        version: 12.10.0
       '@d0paminedriven/prettier-config':
         specifier: workspace:*
         version: link:../../tooling/prettier
@@ -1921,7 +1921,7 @@ importers:
         version: 10.16.0(jiti@2.7.0)(supports-color@7.2.0)
       glob:
         specifier: catalog:glob
-        version: 14.0.7
+        version: 15.0.0
       jiti:
         specifier: catalog:jiti
         version: 2.7.0
@@ -2211,14 +2211,8 @@ packages:
     resolution: {integrity: sha512-dlT1m5e/0yUL0kRNcQn7yGLVThkgbB0Ga/1AmfDDC/8ik6AIiSf2QLQO2zPYvefsHP0aFgxO93cVLCCfDp7kzQ==}
     engines: {node: '>= 20.12.0'}
 
-  '@d0paminedriven/fs@12.9.0':
-    resolution: {integrity: sha512-Z/xyXq99AjQxV3YqpgFiXlrR2OPfDjQl7euEMAMOHTWl/MT5DqF5YG5tX7tmbSWtge/PHMoxgQ5wEQyx8JmpiA==}
-
-  '@d0paminedriven/mimedown-android-arm64@0.10.0':
-    resolution: {integrity: sha512-IRqYrCofv6KPx/O4WGqy456QXRhHTNuJfGZzZTgR1anOSDn5LIVIDmy4uN5NzJuqXGXq6ff9lxRmr302GGx4iA==}
-    engines: {node: '>=24'}
-    cpu: [arm64]
-    os: [android]
+  '@d0paminedriven/fs@12.10.0':
+    resolution: {integrity: sha512-+p2wgZJ79kFt+rML1HuJ54upZxs3Xgo4ukQN64u0DdkEr//3OXc4e0KFmlE5kAwxqVzawPG/IBs7zUH/Zb90BA==}
 
   '@d0paminedriven/mimedown-android-arm64@0.11.0':
     resolution: {integrity: sha512-D9gtBZH/rr9ku/pBNfUPdHantUEdnpmF+XP7+061ekp7i/pmfEkQe6nqkd4xgLblAj8PJFRNRPMKwnAwWiyLeA==}
@@ -2226,11 +2220,11 @@ packages:
     cpu: [arm64]
     os: [android]
 
-  '@d0paminedriven/mimedown-darwin-arm64@0.10.0':
-    resolution: {integrity: sha512-lCYyee8unsSN3eVCSMMAejlKKlGwoAOqPyWbsd7YDOpfV4Dc/IxpqmWDP1Gm1rEX1e3ud2wsyXwt1XoGQbqGmw==}
+  '@d0paminedriven/mimedown-android-arm64@0.13.0':
+    resolution: {integrity: sha512-uoHwsZZw9FtkusdI8OkIIBLjsenEAEOBy98usPXSK62MvHWYOBXWJHxAAbf/7MUXgswpY4MojB19rX7x7PZC4w==}
     engines: {node: '>=24'}
     cpu: [arm64]
-    os: [darwin]
+    os: [android]
 
   '@d0paminedriven/mimedown-darwin-arm64@0.11.0':
     resolution: {integrity: sha512-AGJzd+yJjqQs4oYgMlVnDiQrgVAhkEHhQoDjkzSHiUFpEUtTv9Az1cp6UNK690MNHi+yHnPA5r80y+Ik2vTwrA==}
@@ -2238,10 +2232,10 @@ packages:
     cpu: [arm64]
     os: [darwin]
 
-  '@d0paminedriven/mimedown-darwin-x64@0.10.0':
-    resolution: {integrity: sha512-tSUdsUp2fkzbuwd/HTEa8aUej8nglu5Xj3v5YwLQ0FHiUKCGWGgdbs5yuSjzGjlZ1TJlfZdgIgWe3kB9KeQR+A==}
+  '@d0paminedriven/mimedown-darwin-arm64@0.13.0':
+    resolution: {integrity: sha512-cbxGsSz8W0h/O30NKBX0YmX3mENftbZgymUONGe2a+ItffWK+Js2CaXn5csO0g+6eaGkK31WWiF8SHT5JlCVog==}
     engines: {node: '>=24'}
-    cpu: [x64]
+    cpu: [arm64]
     os: [darwin]
 
   '@d0paminedriven/mimedown-darwin-x64@0.11.0':
@@ -2250,11 +2244,11 @@ packages:
     cpu: [x64]
     os: [darwin]
 
-  '@d0paminedriven/mimedown-freebsd-x64@0.10.0':
-    resolution: {integrity: sha512-OSuE3fZYb/unSy6aLs3BGk5MBIvlWqsb0Pqm0EzOMlAL1uqFJLEnKP/GZz9FW+FOxlV0Hho8VogzVk61qedALg==}
+  '@d0paminedriven/mimedown-darwin-x64@0.13.0':
+    resolution: {integrity: sha512-vZfMCDKGGqf+l4g+2MoycpX5ZJjJUlGAeN4Pp8vrIPClaFKz8Z8Vwbn1QDMqKPnxYHxvYHwoLDxntNX1aodoaA==}
     engines: {node: '>=24'}
     cpu: [x64]
-    os: [freebsd]
+    os: [darwin]
 
   '@d0paminedriven/mimedown-freebsd-x64@0.11.0':
     resolution: {integrity: sha512-Lad8aGrJ1Igjr7tW05FrEHKNHceYiRFwFHU6NEji7bANKkkM3TBZJDN467HIs43G/w2GupMYRt/7yl0F7E8ILA==}
@@ -2262,11 +2256,11 @@ packages:
     cpu: [x64]
     os: [freebsd]
 
-  '@d0paminedriven/mimedown-linux-arm-gnueabihf@0.10.0':
-    resolution: {integrity: sha512-d3c1AIAeNlH0BkI1mjuTXk1jg0O9wdfGbWu01DaUaoPTTZfcpTin4U2mVjL/QpSd4UtSw+Q22lV85t8amxV4Kg==}
+  '@d0paminedriven/mimedown-freebsd-x64@0.13.0':
+    resolution: {integrity: sha512-zM0TKN93CywBFuekejmNiHp8Mm0mj2jEuKLDNRe3TBm/rdkFaD/1nCiFMvNiFH+5OthLHo3r3+sVdYVuu5Q8Hg==}
     engines: {node: '>=24'}
-    cpu: [arm]
-    os: [linux]
+    cpu: [x64]
+    os: [freebsd]
 
   '@d0paminedriven/mimedown-linux-arm-gnueabihf@0.11.0':
     resolution: {integrity: sha512-RaShslrTt4AkZWDf4cKWhTeE8L20gWQ5JCDiNlSSascPjluMbvBKkj4/gg/1PhIQEdhS5CNcvNhvfqyR7v2vuw==}
@@ -2274,12 +2268,11 @@ packages:
     cpu: [arm]
     os: [linux]
 
-  '@d0paminedriven/mimedown-linux-arm64-gnu@0.10.0':
-    resolution: {integrity: sha512-y9fVulUFiUBjwS5RnhblORYXY0YVMTnv2KzcraXFAdZh26ofBRWyC51wl7rUwq/ZNl58mXAB0L+xp+2iThhqfw==}
+  '@d0paminedriven/mimedown-linux-arm-gnueabihf@0.13.0':
+    resolution: {integrity: sha512-ioXyYtfRvC83+n2wdIY8aITyBnSkBCQLtN3BA7LzFlGicPdeQpxFiZaa/HiL7nWHxSRIe7vf3dTLHpOuiIpqVA==}
     engines: {node: '>=24'}
-    cpu: [arm64]
+    cpu: [arm]
     os: [linux]
-    libc: [glibc]
 
   '@d0paminedriven/mimedown-linux-arm64-gnu@0.11.0':
     resolution: {integrity: sha512-+KTO0HnzdowOq+jQWLyAjz7H086vAGB0FcBCqg7EIj18bqvs3u7NVP6U7lNEeT2FlvA2nKgAOYt2qvnTn5EV5g==}
@@ -2288,12 +2281,12 @@ packages:
     os: [linux]
     libc: [glibc]
 
-  '@d0paminedriven/mimedown-linux-arm64-musl@0.10.0':
-    resolution: {integrity: sha512-crvhhJn9GVWXgMHGoKYhWgdgrSoHMwz/yZIH8ZU1gh/TuSH6Ht40cxrQ9KTkrr0uSY88OtMrcNeXrl8dcN/LIg==}
+  '@d0paminedriven/mimedown-linux-arm64-gnu@0.13.0':
+    resolution: {integrity: sha512-4o3vn4CLS1IaksOxGHVeJ9wmJPDbN5OR3DfcYLElKpvyWRuyLnBYlHrlZWRtyEwQY3wjgZe05IDiZwK1OYbFaw==}
     engines: {node: '>=24'}
     cpu: [arm64]
     os: [linux]
-    libc: [musl]
+    libc: [glibc]
 
   '@d0paminedriven/mimedown-linux-arm64-musl@0.11.0':
     resolution: {integrity: sha512-VeduA5v2Mhn5zk3qU4ReKP+HavWwEzhRhg7iEDDlsdAiR5b9XKWTAGA5L+ezhvVd+q/0w8dlj7VcQ3aarwNnMQ==}
@@ -2302,12 +2295,12 @@ packages:
     os: [linux]
     libc: [musl]
 
-  '@d0paminedriven/mimedown-linux-x64-gnu@0.10.0':
-    resolution: {integrity: sha512-G1ANdaXTZkbu91ZOBeZMQ3nfY30HPshZoUvvcPNJBApkIIonirhSMTEvoIyu8/83k3MkjIRdkJOmEpv9MXq4RA==}
+  '@d0paminedriven/mimedown-linux-arm64-musl@0.13.0':
+    resolution: {integrity: sha512-BnKeO3ekUAK3zW4r7hA+RUrZkX0PA/hVWdZvVPkxF2RUBUv2x7b89KzQ1mgZwijY7zUeMBWToOdylDtf3GXGPw==}
     engines: {node: '>=24'}
-    cpu: [x64]
+    cpu: [arm64]
     os: [linux]
-    libc: [glibc]
+    libc: [musl]
 
   '@d0paminedriven/mimedown-linux-x64-gnu@0.11.0':
     resolution: {integrity: sha512-7ZqP7WJg9RhGLgZFd4Gq5RnWShpB/Lh4W7WQtqRT/oUU/Gxpbzw65MqaoG0B/kdAAV03B4kid/De5OkgLi+F+w==}
@@ -2316,12 +2309,12 @@ packages:
     os: [linux]
     libc: [glibc]
 
-  '@d0paminedriven/mimedown-linux-x64-musl@0.10.0':
-    resolution: {integrity: sha512-BvIlx9TFZIg6MTraGosWu4ItfIzvHvDx/Bh4insGEYhPh69pgWanARyReRuIWuvwem0KXWoquNCXUGgzMWxV5A==}
+  '@d0paminedriven/mimedown-linux-x64-gnu@0.13.0':
+    resolution: {integrity: sha512-gQq1TF59nlPA8yAFT7Zpsp5q5Ln+8Z9sq6oqnR0XsapuKHkH2viG7egTdi/9mqtYBE/pIK1HaDNGWpQL9hatng==}
     engines: {node: '>=24'}
     cpu: [x64]
     os: [linux]
-    libc: [musl]
+    libc: [glibc]
 
   '@d0paminedriven/mimedown-linux-x64-musl@0.11.0':
     resolution: {integrity: sha512-b7N3Md4/fId1YOtdTuH5JULApOD7R4kjChOoeUII2m4DCGp/FsooNvj76d1Pu29FeHTRenlFIWFZck3bamP7rw==}
@@ -2330,21 +2323,22 @@ packages:
     os: [linux]
     libc: [musl]
 
-  '@d0paminedriven/mimedown-wasm32-wasi@0.10.0':
-    resolution: {integrity: sha512-pRFn9iQE0FqQTm+y+SVaJYCIjftSBgka4cUnVRzOcj6UQV9k5GLhA8XgxzLsOS98ji7pAaQGJ9/oGzjAsOkD1A==}
+  '@d0paminedriven/mimedown-linux-x64-musl@0.13.0':
+    resolution: {integrity: sha512-0KZk1UPwJPEBbGQZ8iiM7RKreTa4RizV5hfCFqFo83x4npk9bsR178w5geoK1AmCy4JPUU4cTU7+x5w0/Y6Xww==}
     engines: {node: '>=24'}
-    cpu: [wasm32]
+    cpu: [x64]
+    os: [linux]
+    libc: [musl]
 
   '@d0paminedriven/mimedown-wasm32-wasi@0.11.0':
     resolution: {integrity: sha512-YG3sPmoUenGL+UWaVKzZ0Umlvnor7zwvncfR7fvFBAzr2BvgKI7B9mMa7PqOioSYelO//ZTvRsoNdalJa0jCcg==}
     engines: {node: '>=24'}
     cpu: [wasm32]
 
-  '@d0paminedriven/mimedown-win32-arm64-msvc@0.10.0':
-    resolution: {integrity: sha512-Z+zHpUbcQE/rfWTO2xOAhwRFOmyqG8h6xoSjO6i8pf6x0at8khoGsFPPZ2/aOD+109PhTRvEvBFe0AZUKZ2GgA==}
+  '@d0paminedriven/mimedown-wasm32-wasi@0.13.0':
+    resolution: {integrity: sha512-8j2fHmAHcklxY9lvyXkg8CQ4dLMvBwGjYuvTv9FY6NxcZaSKusqyZOWvWM9yUAs2QZTXhSJCjs1JveqKxTCwiw==}
     engines: {node: '>=24'}
-    cpu: [arm64]
-    os: [win32]
+    cpu: [wasm32]
 
   '@d0paminedriven/mimedown-win32-arm64-msvc@0.11.0':
     resolution: {integrity: sha512-axs6/04yOSAxN/601J2h5AvzO/ckSUw0Nq0p508XEeIMkS3Hl+3ndBjtxWbnCOixFGYQuT1eRoAZL7OhY+CPpQ==}
@@ -2352,10 +2346,10 @@ packages:
     cpu: [arm64]
     os: [win32]
 
-  '@d0paminedriven/mimedown-win32-ia32-msvc@0.10.0':
-    resolution: {integrity: sha512-+fXFPuKEI0QkjuTwWMzH2SrVZ4+sH7yYcO6hqaP1ELFI4PnLvwDtuEqEee903oydS6UQ1kaM2QgzTwcEIbpJvw==}
+  '@d0paminedriven/mimedown-win32-arm64-msvc@0.13.0':
+    resolution: {integrity: sha512-E/mVJU6HzdGYZ7K0Hm4evzvX4Z59yHadBoQVopUKxq6wU+kVT8efoy5fLhO03igyoTXiPrjwffSkPG+NPVw/pg==}
     engines: {node: '>=24'}
-    cpu: [ia32]
+    cpu: [arm64]
     os: [win32]
 
   '@d0paminedriven/mimedown-win32-ia32-msvc@0.11.0':
@@ -2364,10 +2358,10 @@ packages:
     cpu: [ia32]
     os: [win32]
 
-  '@d0paminedriven/mimedown-win32-x64-msvc@0.10.0':
-    resolution: {integrity: sha512-MMq4RADGDGI6u8rRsKFhofrVeHjjxoQUpmF1N1iQcjpNTLSPcdCbytlFwEr2PBujsDTsL/iSa4644++7teEWdA==}
+  '@d0paminedriven/mimedown-win32-ia32-msvc@0.13.0':
+    resolution: {integrity: sha512-6guPFJkmff1j1vThVwKIaHPNMJsk3H6NTmhDsd0FZBnfBvZ691iowcAUo+bklX8Qdt8f0wa2GPfCCppWrfJh6g==}
     engines: {node: '>=24'}
-    cpu: [x64]
+    cpu: [ia32]
     os: [win32]
 
   '@d0paminedriven/mimedown-win32-x64-msvc@0.11.0':
@@ -2376,12 +2370,18 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@d0paminedriven/mimedown@0.10.0':
-    resolution: {integrity: sha512-XSbjQqjkVN7ufN7Klm6y3H0ayzzNQok03kZRwOR2W4gsnDX98AUAIWsgTKI7hz/Idz5FaGOtVqWQTVfGT4iRcg==}
+  '@d0paminedriven/mimedown-win32-x64-msvc@0.13.0':
+    resolution: {integrity: sha512-PNnSDMeAw8KH5e9K07DHGnojsaXHu97Bwog2MYjn/iSgWQuVxhqIH+8xeJb9KCo1O2oeK0b/3NFv/v/CH7aloA==}
     engines: {node: '>=24'}
+    cpu: [x64]
+    os: [win32]
 
   '@d0paminedriven/mimedown@0.11.0':
     resolution: {integrity: sha512-zPM3HHKb3rj3IyCz2UjJyUm4rEVrIG+xBEhAHcO9/YwyjY4BYaZCvDPtywHQIlTPm9/j3SAMQeVMIk6nxDGaYA==}
+    engines: {node: '>=24'}
+
+  '@d0paminedriven/mimedown@0.13.0':
+    resolution: {integrity: sha512-Gc910qlD2iWhVm6cEuuqMSWwWLNaZfNAYdde/LtLyg86CUC99AgO/Oc7qChAEkpWNVdfW3utfqC3pTpmHbSgEg==}
     engines: {node: '>=24'}
 
   '@d0paminedriven/pdfdown-android-arm-eabi@0.22.0':
@@ -5684,9 +5684,9 @@ packages:
     resolution: {integrity: sha512-Wjlyrolmm8uDpm/ogGyXZXb1Z+Ca2B8NbJwqBVg0axK9GbBeoS7yGV6vjXnYdGm6X53iehEuxxbyiKp8QmN4Vw==}
     engines: {node: 18 || 20 || >=22}
 
-  glob@14.0.7:
-    resolution: {integrity: sha512-ob8P0VbyEjcLG2ycNYmzYhZj65kkcN5b7tt5moGhTq3rkXtuU8MB+i0GIzPtLnSHVF2DkK4M+nQRojDvsOGVJw==}
-    engines: {node: 18 || 20 || >=22}
+  glob@15.0.0:
+    resolution: {integrity: sha512-tiRK5MxAsWTadBLU7T3r2hanLM785BdqH9cfQ9wSTQNU+yULR5gTNiHjB1jpp88qIbX1U+rdrCUXhNv9A2G91g==}
+    engines: {node: 20 || >=22}
 
   globals@11.12.0:
     resolution: {integrity: sha512-WOBp/EEGUiIsJSp7wcv/y6MO+lV9UoncWqxuFfm8eBwzWNgyfBd6Gz+IeKQ9jCmyhoH99g15M3T+QaVHFjizVA==}
@@ -6643,9 +6643,9 @@ packages:
     resolution: {integrity: sha512-3O/iVVsJAPsOnpwWIeD+d6z/7PmqApyQePUtCndjatj/9I5LylHvt5qluFaBT3I5h3r1ejfR056c+FCv+NnNXg==}
     engines: {node: 18 || 20 || >=22}
 
-  path-scurry@3.0.0:
-    resolution: {integrity: sha512-1pTbQqH1wIwMi/eleQ5leFTTCkzFsPcgXNjwOA8YGGW/W4/kHT3dssE7Z6NH+zuqNLOzOB0uaD61yl7cAcVhgg==}
-    engines: {node: 18 || 20 || >=22}
+  path-scurry@4.1.0:
+    resolution: {integrity: sha512-V/lmmLwmIUkQzwMR7vAvmTfFH6Pq3QLJryRRO7QSEH5ZpjxpWXA5hGVH1fVnUaT8q8qb1J08NGaaTu501JLRnA==}
+    engines: {node: 20 || >=22}
 
   pathe@2.0.3:
     resolution: {integrity: sha512-WUjGcAqP1gQacoQe+OBJsFA7Ld4DyXuUIjZ5cc75cLHvJ7dtNsTugphxIADwspS+AraAUePCKrSVtPLFj/F88w==}
@@ -8080,73 +8080,66 @@ snapshots:
       fast-wrap-ansi: 0.2.0
       sisteransi: 1.0.5
 
-  '@d0paminedriven/fs@12.9.0':
+  '@d0paminedriven/fs@12.10.0':
     dependencies:
-      '@d0paminedriven/mimedown': 0.10.0
+      '@d0paminedriven/mimedown': 0.11.0
       '@d0paminedriven/pdfdown': 0.22.0
       dotenv: 18.0.10
       dotenv-expand: 1000.0.0
       fflate: 0.8.3
 
-  '@d0paminedriven/mimedown-android-arm64@0.10.0':
-    optional: true
-
   '@d0paminedriven/mimedown-android-arm64@0.11.0':
     optional: true
 
-  '@d0paminedriven/mimedown-darwin-arm64@0.10.0':
+  '@d0paminedriven/mimedown-android-arm64@0.13.0':
     optional: true
 
   '@d0paminedriven/mimedown-darwin-arm64@0.11.0':
     optional: true
 
-  '@d0paminedriven/mimedown-darwin-x64@0.10.0':
+  '@d0paminedriven/mimedown-darwin-arm64@0.13.0':
     optional: true
 
   '@d0paminedriven/mimedown-darwin-x64@0.11.0':
     optional: true
 
-  '@d0paminedriven/mimedown-freebsd-x64@0.10.0':
+  '@d0paminedriven/mimedown-darwin-x64@0.13.0':
     optional: true
 
   '@d0paminedriven/mimedown-freebsd-x64@0.11.0':
     optional: true
 
-  '@d0paminedriven/mimedown-linux-arm-gnueabihf@0.10.0':
+  '@d0paminedriven/mimedown-freebsd-x64@0.13.0':
     optional: true
 
   '@d0paminedriven/mimedown-linux-arm-gnueabihf@0.11.0':
     optional: true
 
-  '@d0paminedriven/mimedown-linux-arm64-gnu@0.10.0':
+  '@d0paminedriven/mimedown-linux-arm-gnueabihf@0.13.0':
     optional: true
 
   '@d0paminedriven/mimedown-linux-arm64-gnu@0.11.0':
     optional: true
 
-  '@d0paminedriven/mimedown-linux-arm64-musl@0.10.0':
+  '@d0paminedriven/mimedown-linux-arm64-gnu@0.13.0':
     optional: true
 
   '@d0paminedriven/mimedown-linux-arm64-musl@0.11.0':
     optional: true
 
-  '@d0paminedriven/mimedown-linux-x64-gnu@0.10.0':
+  '@d0paminedriven/mimedown-linux-arm64-musl@0.13.0':
     optional: true
 
   '@d0paminedriven/mimedown-linux-x64-gnu@0.11.0':
     optional: true
 
-  '@d0paminedriven/mimedown-linux-x64-musl@0.10.0':
+  '@d0paminedriven/mimedown-linux-x64-gnu@0.13.0':
     optional: true
 
   '@d0paminedriven/mimedown-linux-x64-musl@0.11.0':
     optional: true
 
-  '@d0paminedriven/mimedown-wasm32-wasi@0.10.0':
-    dependencies:
-      '@emnapi/core': 2.0.0-beta.3
-      '@emnapi/runtime': 2.0.0-beta.3
-      '@napi-rs/wasm-runtime': 1.2.7(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)
+  '@d0paminedriven/mimedown-linux-x64-musl@0.13.0':
     optional: true
 
   '@d0paminedriven/mimedown-wasm32-wasi@0.11.0':
@@ -8156,39 +8149,30 @@ snapshots:
       '@napi-rs/wasm-runtime': 1.2.7(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)
     optional: true
 
-  '@d0paminedriven/mimedown-win32-arm64-msvc@0.10.0':
+  '@d0paminedriven/mimedown-wasm32-wasi@0.13.0':
+    dependencies:
+      '@emnapi/core': 2.0.0-beta.3
+      '@emnapi/runtime': 2.0.0-beta.3
+      '@napi-rs/wasm-runtime': 1.2.7(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)
     optional: true
 
   '@d0paminedriven/mimedown-win32-arm64-msvc@0.11.0':
     optional: true
 
-  '@d0paminedriven/mimedown-win32-ia32-msvc@0.10.0':
+  '@d0paminedriven/mimedown-win32-arm64-msvc@0.13.0':
     optional: true
 
   '@d0paminedriven/mimedown-win32-ia32-msvc@0.11.0':
     optional: true
 
-  '@d0paminedriven/mimedown-win32-x64-msvc@0.10.0':
+  '@d0paminedriven/mimedown-win32-ia32-msvc@0.13.0':
     optional: true
 
   '@d0paminedriven/mimedown-win32-x64-msvc@0.11.0':
     optional: true
 
-  '@d0paminedriven/mimedown@0.10.0':
-    optionalDependencies:
-      '@d0paminedriven/mimedown-android-arm64': 0.10.0
-      '@d0paminedriven/mimedown-darwin-arm64': 0.10.0
-      '@d0paminedriven/mimedown-darwin-x64': 0.10.0
-      '@d0paminedriven/mimedown-freebsd-x64': 0.10.0
-      '@d0paminedriven/mimedown-linux-arm-gnueabihf': 0.10.0
-      '@d0paminedriven/mimedown-linux-arm64-gnu': 0.10.0
-      '@d0paminedriven/mimedown-linux-arm64-musl': 0.10.0
-      '@d0paminedriven/mimedown-linux-x64-gnu': 0.10.0
-      '@d0paminedriven/mimedown-linux-x64-musl': 0.10.0
-      '@d0paminedriven/mimedown-wasm32-wasi': 0.10.0
-      '@d0paminedriven/mimedown-win32-arm64-msvc': 0.10.0
-      '@d0paminedriven/mimedown-win32-ia32-msvc': 0.10.0
-      '@d0paminedriven/mimedown-win32-x64-msvc': 0.10.0
+  '@d0paminedriven/mimedown-win32-x64-msvc@0.13.0':
+    optional: true
 
   '@d0paminedriven/mimedown@0.11.0':
     optionalDependencies:
@@ -8205,6 +8189,22 @@ snapshots:
       '@d0paminedriven/mimedown-win32-arm64-msvc': 0.11.0
       '@d0paminedriven/mimedown-win32-ia32-msvc': 0.11.0
       '@d0paminedriven/mimedown-win32-x64-msvc': 0.11.0
+
+  '@d0paminedriven/mimedown@0.13.0':
+    optionalDependencies:
+      '@d0paminedriven/mimedown-android-arm64': 0.13.0
+      '@d0paminedriven/mimedown-darwin-arm64': 0.13.0
+      '@d0paminedriven/mimedown-darwin-x64': 0.13.0
+      '@d0paminedriven/mimedown-freebsd-x64': 0.13.0
+      '@d0paminedriven/mimedown-linux-arm-gnueabihf': 0.13.0
+      '@d0paminedriven/mimedown-linux-arm64-gnu': 0.13.0
+      '@d0paminedriven/mimedown-linux-arm64-musl': 0.13.0
+      '@d0paminedriven/mimedown-linux-x64-gnu': 0.13.0
+      '@d0paminedriven/mimedown-linux-x64-musl': 0.13.0
+      '@d0paminedriven/mimedown-wasm32-wasi': 0.13.0
+      '@d0paminedriven/mimedown-win32-arm64-msvc': 0.13.0
+      '@d0paminedriven/mimedown-win32-ia32-msvc': 0.13.0
+      '@d0paminedriven/mimedown-win32-x64-msvc': 0.13.0
 
   '@d0paminedriven/pdfdown-android-arm-eabi@0.22.0':
     optional: true
@@ -11206,11 +11206,10 @@ snapshots:
       minipass: 7.1.3
       path-scurry: 2.0.2
 
-  glob@14.0.7:
+  glob@15.0.0:
     dependencies:
       minimatch: 11.0.9
-      minipass: 7.1.3
-      path-scurry: 3.0.0
+      path-scurry: 4.1.0
 
   globals@11.12.0: {}
 
@@ -12504,10 +12503,7 @@ snapshots:
       lru-cache: 11.5.3
       minipass: 7.1.3
 
-  path-scurry@3.0.0:
-    dependencies:
-      lru-cache: 11.5.3
-      minipass: 7.1.3
+  path-scurry@4.1.0: {}
 
   pathe@2.0.3: {}
 

@@ -32,8 +32,8 @@ catalogs:
   cva:
     class-variance-authority: ^0.7.1
   dd:
-    "@d0paminedriven/fs": ^12.9.0
-    "@d0paminedriven/mimedown": ^0.11.0
+    "@d0paminedriven/fs": ^12.10.0
+    "@d0paminedriven/mimedown": ^0.13.0
     "@d0paminedriven/pdfdown": ^0.22.0
   dotenv:
     dotenv: ^18.0.10
@@ -54,7 +54,7 @@ catalogs:
   geist:
     geist: ^1.9.2
   glob:
-    glob: ^14.0.7
+    glob: ^15.0.0
   gradient:
     gradient-string: ^3.0.0
     "@types/gradient-string": ^1.1.6
