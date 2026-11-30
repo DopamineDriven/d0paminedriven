@@ -22,18 +22,18 @@ export function CodeBlock({ children, className, ...rest }: CodeBlockProps) {
   };
 
   return (
-    <div className="relative m-0 w-full p-0">
+    <div className="ui:relative ui:m-0 ui:w-full ui:p-0">
       <pre
         ref={codeRef}
         className={cn(
           className,
-          `scrollbar-none overflow-x-auto overscroll-x-contain p-0 pt-8 pr-12 [-webkit-overflow-scrolling:touch] [&::-webkit-scrollbar]:hidden`,
-          `mask-[linear-gradient(to_right,transparent,black_14px,black_calc(100%-52px),transparent)] mask-size-[100%_100%] mask-no-repeat sm:mask-none`
+          `ui:scrollbar-none ui:overflow-x-auto ui:overscroll-x-contain ui:p-0 ui:pt-8 ui:pr-12 ui:[-webkit-overflow-scrolling:touch] ui:[&::-webkit-scrollbar]:hidden`,
+          `ui:mask-[linear-gradient(to_right,transparent,black_14px,black_calc(100%-52px),transparent)] ui:mask-size-[100%_100%] ui:mask-no-repeat ui:sm:mask-none`
         )}
         {...rest}>
         {children}
       </pre>
-      <div className="absolute top-1.5 right-1.5 z-10 cursor-pointer sm:top-3 sm:right-3">
+      <div className="ui:absolute ui:top-1.5 ui:right-1.5 ui:z-10 ui:cursor-pointer ui:sm:top-3 ui:sm:right-3">
         <CopyButton getCodeAction={getCode} />
       </div>
     </div>

@@ -41,7 +41,7 @@ function BaseToggleGroup({
       data-orientation={orientation}
       style={{ "--gap": spacing }}
       className={cn(
-        "group/toggle-group flex w-fit flex-row items-center gap-[--spacing(var(--gap))] rounded-lg data-vertical:flex-col data-vertical:items-stretch data-[size=sm]:rounded-[min(var(--radius-md),10px)]",
+        "ui:group/toggle-group ui:flex ui:w-fit ui:flex-row ui:items-center ui:gap-[--spacing(var(--gap))] ui:rounded-lg ui:data-vertical:flex-col ui:data-vertical:items-stretch ui:data-[size=sm]:rounded-[min(var(--radius-md),10px)]",
         className
       )}
       {...props}>
@@ -69,7 +69,7 @@ function BaseToggleGroupItem({
       data-size={context.size ?? size}
       data-spacing={context.spacing}
       className={cn(
-        "shrink-0 group-data-[spacing=0]/toggle-group:rounded-none group-data-[spacing=0]/toggle-group:px-2 focus:z-10 focus-visible:z-10 group-data-[spacing=0]/toggle-group:has-data-[icon=inline-end]:pr-1.5 group-data-[spacing=0]/toggle-group:has-data-[icon=inline-start]:pl-1.5 group-data-horizontal/toggle-group:data-[spacing=0]:first:rounded-l-lg group-data-vertical/toggle-group:data-[spacing=0]:first:rounded-t-lg group-data-horizontal/toggle-group:data-[spacing=0]:last:rounded-r-lg group-data-vertical/toggle-group:data-[spacing=0]:last:rounded-b-lg group-data-horizontal/toggle-group:data-[spacing=0]:data-[variant=outline]:border-l-0 group-data-vertical/toggle-group:data-[spacing=0]:data-[variant=outline]:border-t-0 group-data-horizontal/toggle-group:data-[spacing=0]:data-[variant=outline]:first:border-l group-data-vertical/toggle-group:data-[spacing=0]:data-[variant=outline]:first:border-t",
+        "ui:shrink-0 ui:group-data-[spacing=0]/toggle-group:rounded-none ui:group-data-[spacing=0]/toggle-group:px-2 ui:focus:z-10 ui:focus-visible:z-10 ui:group-data-[spacing=0]/toggle-group:has-data-[icon=inline-end]:pr-1.5 ui:group-data-[spacing=0]/toggle-group:has-data-[icon=inline-start]:pl-1.5 ui:group-data-horizontal/toggle-group:data-[spacing=0]:first:rounded-l-lg ui:group-data-vertical/toggle-group:data-[spacing=0]:first:rounded-t-lg ui:group-data-horizontal/toggle-group:data-[spacing=0]:last:rounded-r-lg ui:group-data-vertical/toggle-group:data-[spacing=0]:last:rounded-b-lg ui:group-data-horizontal/toggle-group:data-[spacing=0]:data-[variant=outline]:border-l-0 ui:group-data-vertical/toggle-group:data-[spacing=0]:data-[variant=outline]:border-t-0 ui:group-data-horizontal/toggle-group:data-[spacing=0]:data-[variant=outline]:first:border-l ui:group-data-vertical/toggle-group:data-[spacing=0]:data-[variant=outline]:first:border-t",
         baseToggleVariants({
           variant: context.variant ?? variant,
           size: context.size ?? size

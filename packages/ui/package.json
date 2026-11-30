@@ -1,6 +1,6 @@
 {
   "name": "@d0paminedriven/ui",
-  "version": "3.0.1",
+  "version": "4.0.0",
   "description": "convenient ui helpers",
   "files": [
     "dist/**/*.{js,mjs,cjs,d.mts,d.ts,d.cts,css}"
@@ -96,7 +96,8 @@
     "next": "catalog:next",
     "react": "catalog:react",
     "react-dom": "catalog:react",
-    "tailwindcss": "catalog:tw"
+    "tailwindcss": "catalog:tw",
+    "tw-animate-css": "catalog:tw"
   },
   "dependencies": {
     "@base-ui/react": "catalog:bui",
@@ -164,6 +165,7 @@
     "tsdown": "catalog:tsdown",
     "tslib": "catalog:tslib",
     "tsx": "catalog:tsx",
+    "tw-animate-css": "catalog:tw",
     "typescript": "catalog:ts",
     "typescript-eslint": "catalog:tseslint",
     "unplugin-lightningcss": "catalog:lightningcss",

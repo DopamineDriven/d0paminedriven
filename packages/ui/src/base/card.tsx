@@ -11,7 +11,7 @@ function BaseCard({
       data-slot="card"
       data-size={size}
       className={cn(
-        "group/card bg-card text-card-foreground ring-foreground/10 flex flex-col gap-(--card-spacing) overflow-hidden rounded-xl py-(--card-spacing) text-sm ring-1 [--card-spacing:--spacing(4)] has-data-[slot=card-footer]:pb-0 has-[>img:first-child]:pt-0 data-[size=sm]:[--card-spacing:--spacing(3)] data-[size=sm]:has-data-[slot=card-footer]:pb-0 *:[img:first-child]:rounded-t-xl *:[img:last-child]:rounded-b-xl",
+        "ui:group/card ui:bg-card ui:text-card-foreground ui:ring-foreground/10 ui:flex ui:flex-col ui:gap-(--card-spacing) ui:overflow-hidden ui:rounded-xl ui:py-(--card-spacing) ui:text-sm ui:ring-1 ui:[--card-spacing:--spacing(4)] ui:has-data-[slot=card-footer]:pb-0 ui:has-[>img:first-child]:pt-0 ui:data-[size=sm]:[--card-spacing:--spacing(3)] ui:data-[size=sm]:has-data-[slot=card-footer]:pb-0 ui:*:[img:first-child]:rounded-t-xl ui:*:[img:last-child]:rounded-b-xl",
         className
       )}
       {...props}
@@ -24,7 +24,7 @@ function BaseCardHeader({ className, ...props }: ComponentPropsWithRef<"div">) {
     <div
       data-slot="card-header"
       className={cn(
-        "group/card-header @container/card-header grid auto-rows-min items-start gap-1 rounded-t-xl px-(--card-spacing) has-data-[slot=card-action]:grid-cols-[1fr_auto] has-data-[slot=card-description]:grid-rows-[auto_auto] [.border-b]:pb-(--card-spacing)",
+        "ui:group/card-header ui:@container/card-header ui:grid ui:auto-rows-min ui:items-start ui:gap-1 ui:rounded-t-xl ui:px-(--card-spacing) ui:has-data-[slot=card-action]:grid-cols-[1fr_auto] ui:has-data-[slot=card-description]:grid-rows-[auto_auto] ui:[.border-b,[class~='ui:border-b']]:pb-(--card-spacing)",
         className
       )}
       {...props}
@@ -37,7 +37,7 @@ function BaseCardTitle({ className, ...props }: ComponentPropsWithRef<"div">) {
     <div
       data-slot="card-title"
       className={cn(
-        "cn-font-heading text-base leading-snug font-medium group-data-[size=sm]/card:text-sm",
+        "cn-font-heading ui:text-base ui:leading-snug ui:font-medium ui:group-data-[size=sm]/card:text-sm",
         className
       )}
       {...props}
@@ -52,7 +52,7 @@ function BaseCardDescription({
   return (
     <div
       data-slot="card-description"
-      className={cn("text-muted-foreground text-sm", className)}
+      className={cn("ui:text-muted-foreground ui:text-sm", className)}
       {...props}
     />
   );
@@ -63,7 +63,7 @@ function BaseCardAction({ className, ...props }: ComponentPropsWithRef<"div">) {
     <div
       data-slot="card-action"
       className={cn(
-        "col-start-2 row-span-2 row-start-1 self-start justify-self-end",
+        "ui:col-start-2 ui:row-span-2 ui:row-start-1 ui:self-start ui:justify-self-end",
         className
       )}
       {...props}
@@ -75,7 +75,7 @@ function BaseCardContent({ className, ...props }: ComponentPropsWithRef<"div">) 
   return (
     <div
       data-slot="card-content"
-      className={cn("px-(--card-spacing)", className)}
+      className={cn("ui:px-(--card-spacing)", className)}
       {...props}
     />
   );
@@ -86,7 +86,7 @@ function BaseCardFooter({ className, ...props }: ComponentPropsWithRef<"div">) {
     <div
       data-slot="card-footer"
       className={cn(
-        "bg-muted/50 flex items-center rounded-b-xl border-t p-(--card-spacing)",
+        "ui:bg-muted/50 ui:flex ui:items-center ui:rounded-b-xl ui:border-t ui:p-(--card-spacing)",
         className
       )}
       {...props}

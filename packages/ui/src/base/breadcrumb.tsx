@@ -21,7 +21,7 @@ function BaseBreadcrumbList({ className, ...props }: ComponentPropsWithRef<"ol">
     <ol
       data-slot="breadcrumb-list"
       className={cn(
-        "text-muted-foreground flex flex-wrap items-center gap-1.5 text-sm wrap-break-word",
+        "ui:text-muted-foreground ui:flex ui:flex-wrap ui:items-center ui:gap-1.5 ui:text-sm ui:wrap-break-word",
         className
       )}
       {...props}
@@ -33,7 +33,7 @@ function BaseBreadcrumbItem({ className, ...props }: ComponentPropsWithRef<"li">
   return (
     <li
       data-slot="breadcrumb-item"
-      className={cn("inline-flex items-center gap-1", className)}
+      className={cn("ui:inline-flex ui:items-center ui:gap-1", className)}
       {...props}
     />
   );
@@ -48,7 +48,7 @@ function BaseBreadcrumbLink({
     defaultTagName: "a",
     props: mergeProps<"a">(
       {
-        className: cn("transition-colors hover:text-foreground", className)
+        className: cn("ui:transition-colors ui:hover:text-foreground", className)
       },
       props
     ),
@@ -69,7 +69,7 @@ function BaseBreadcrumbPage({
       role="link"
       aria-disabled="true"
       aria-current="page"
-      className={cn("text-foreground font-normal", className)}
+      className={cn("ui:text-foreground ui:font-normal", className)}
       {...props}
     />
   );
@@ -85,7 +85,7 @@ function BaseBreadcrumbSeparator({
       data-slot="breadcrumb-separator"
       role="presentation"
       aria-hidden="true"
-      className={cn("[&>svg]:size-3.5", className)}
+      className={cn("ui:[&>svg]:size-3.5", className)}
       {...props}>
       {children ?? <ChevronRight className="cn-rtl-flip" />}
     </li>
@@ -102,12 +102,12 @@ function BaseBreadcrumbEllipsis({
       role="presentation"
       aria-hidden="true"
       className={cn(
-        "flex size-5 items-center justify-center [&>svg]:size-4",
+        "ui:flex ui:size-5 ui:items-center ui:justify-center ui:[&>svg]:size-4",
         className
       )}
       {...props}>
       <MoreHorizontal />
-      <span className="sr-only">More</span>
+      <span className="ui:sr-only">More</span>
     </span>
   );
 }

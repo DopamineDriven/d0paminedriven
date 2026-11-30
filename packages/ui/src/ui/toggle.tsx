@@ -7,18 +7,18 @@ import * as TogglePrimitive from "@radix-ui/react-toggle";
 import { cva } from "class-variance-authority";
 
 const toggleVariants = cva(
-  "inline-flex items-center justify-center gap-2 rounded-md text-sm font-medium hover:bg-muted hover:text-muted-foreground disabled:pointer-events-none disabled:opacity-50 data-[state=on]:bg-accent data-[state=on]:text-accent-foreground [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 [&_svg]:shrink-0 focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] outline-none transition-[color,box-shadow] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive whitespace-nowrap",
+  "ui:inline-flex ui:items-center ui:justify-center ui:gap-2 ui:rounded-md ui:text-sm ui:font-medium ui:hover:bg-muted ui:hover:text-muted-foreground ui:disabled:pointer-events-none ui:disabled:opacity-50 ui:data-[state=on]:bg-accent ui:data-[state=on]:text-accent-foreground ui:[&_svg]:pointer-events-none ui:[&_svg:not([class*='size-'])]:size-4 ui:[&_svg]:shrink-0 ui:focus-visible:border-ring ui:focus-visible:ring-ring/50 ui:focus-visible:ring-[3px] ui:outline-none ui:transition-[color,box-shadow] ui:aria-invalid:ring-destructive/20 ui:dark:aria-invalid:ring-destructive/40 ui:aria-invalid:border-destructive ui:whitespace-nowrap",
   {
     variants: {
       variant: {
-        default: "bg-transparent",
+        default: "ui:bg-transparent",
         outline:
-          "border border-input bg-transparent shadow-xs hover:bg-accent hover:text-accent-foreground"
+          "ui:border ui:border-input ui:bg-transparent ui:shadow-xs ui:hover:bg-accent ui:hover:text-accent-foreground"
       },
       size: {
-        default: "h-9 px-2 min-w-9",
-        sm: "h-8 px-1.5 min-w-8",
-        lg: "h-10 px-2.5 min-w-10"
+        default: "ui:h-9 ui:px-2 ui:min-w-9",
+        sm: "ui:h-8 ui:px-1.5 ui:min-w-8",
+        lg: "ui:h-10 ui:px-2.5 ui:min-w-10"
       }
     },
     defaultVariants: {
