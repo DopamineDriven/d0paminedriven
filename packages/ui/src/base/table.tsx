@@ -7,10 +7,10 @@ function BaseTable({ className, ...props }: ComponentPropsWithRef<"table">) {
   return (
     <div
       data-slot="table-container"
-      className="relative w-full overflow-x-auto">
+      className="ui:relative ui:w-full ui:overflow-x-auto">
       <table
         data-slot="table"
-        className={cn("w-full caption-bottom text-sm", className)}
+        className={cn("ui:w-full ui:caption-bottom ui:text-sm", className)}
         {...props}
       />
     </div>
@@ -24,7 +24,7 @@ function BaseTableHeader({
   return (
     <thead
       data-slot="table-header"
-      className={cn("[&_tr]:border-b", className)}
+      className={cn("ui:[&_tr]:border-b", className)}
       {...props}
     />
   );
@@ -37,7 +37,7 @@ function BaseTableBody({
   return (
     <tbody
       data-slot="table-body"
-      className={cn("[&_tr:last-child]:border-0", className)}
+      className={cn("ui:[&_tr:last-child]:border-0", className)}
       {...props}
     />
   );
@@ -51,7 +51,7 @@ function BaseTableFooter({
     <tfoot
       data-slot="table-footer"
       className={cn(
-        "bg-muted/50 border-t font-medium [&>tr]:last:border-b-0",
+        "ui:bg-muted/50 ui:border-t ui:font-medium ui:[&>tr]:last:border-b-0",
         className
       )}
       {...props}
@@ -64,7 +64,7 @@ function BaseTableRow({ className, ...props }: ComponentPropsWithRef<"tr">) {
     <tr
       data-slot="table-row"
       className={cn(
-        "hover:bg-muted/50 has-aria-expanded:bg-muted/50 data-[state=selected]:bg-muted border-b transition-colors",
+        "ui:hover:bg-muted/50 ui:has-aria-expanded:bg-muted/50 ui:data-[state=selected]:bg-muted ui:border-b ui:transition-colors",
         className
       )}
       {...props}
@@ -77,7 +77,7 @@ function BaseTableHead({ className, ...props }: ComponentPropsWithRef<"th">) {
     <th
       data-slot="table-head"
       className={cn(
-        "text-foreground h-10 px-2 text-left align-middle font-medium whitespace-nowrap has-[[role=checkbox]]:pr-0",
+        "ui:text-foreground ui:h-10 ui:px-2 ui:text-left ui:align-middle ui:font-medium ui:whitespace-nowrap ui:has-[[role=checkbox]]:pr-0",
         className
       )}
       {...props}
@@ -90,7 +90,7 @@ function BaseTableCell({ className, ...props }: ComponentPropsWithRef<"td">) {
     <td
       data-slot="table-cell"
       className={cn(
-        "p-2 align-middle whitespace-nowrap has-[[role=checkbox]]:pr-0",
+        "ui:p-2 ui:align-middle ui:whitespace-nowrap ui:has-[[role=checkbox]]:pr-0",
         className
       )}
       {...props}
@@ -105,7 +105,7 @@ function BaseTableCaption({
   return (
     <caption
       data-slot="table-caption"
-      className={cn("text-muted-foreground mt-4 text-sm", className)}
+      className={cn("ui:text-muted-foreground ui:mt-4 ui:text-sm", className)}
       {...props}
     />
   );

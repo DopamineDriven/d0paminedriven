@@ -1764,6 +1764,9 @@ importers:
       tsx:
         specifier: catalog:tsx
         version: 4.23.15
+      tw-animate-css:
+        specifier: catalog:tw
+        version: 1.4.0
       typescript:
         specifier: catalog:ts
         version: 7.1.0-dev.20261126.1

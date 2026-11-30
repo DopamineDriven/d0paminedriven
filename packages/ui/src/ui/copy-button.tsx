@@ -45,14 +45,14 @@ export function CopyButton({
       {...rest}
       onClick={copy}
       className={cn(
-        "border/10 z-10 flex size-4 cursor-pointer items-center rounded-md bg-gray-700/10 p-0.5 text-xs text-gray-200 outline-none hover:bg-gray-600/20 focus:outline-none sm:size-8 sm:p-1",
+        "ui:border/10 ui:z-10 ui:flex ui:size-4 ui:cursor-pointer ui:items-center ui:rounded-md ui:bg-gray-700/10 ui:p-0.5 ui:text-xs ui:text-gray-200 ui:outline-none ui:hover:bg-gray-600/20 ui:focus:outline-none ui:sm:size-8 ui:sm:p-1",
         className
       )}
       aria-label={isCopied ? "Copied!" : "Copy to Clipboard"}>
       {isCopied ? (
-        <Check className="size-5 sm:size-6" />
+        <Check className="ui:size-5 ui:sm:size-6" />
       ) : (
-        <Copy className="size-5 sm:size-6" />
+        <Copy className="ui:size-5 ui:sm:size-6" />
       )}
     </button>
   );

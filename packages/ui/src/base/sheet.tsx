@@ -34,7 +34,7 @@ function BaseSheetOverlay({
     <SheetPrimitive.Backdrop
       data-slot="sheet-overlay"
       className={cn(
-        "fixed inset-0 z-50 bg-black/10 transition-opacity duration-150 data-ending-style:opacity-0 data-starting-style:opacity-0 supports-backdrop-filter:backdrop-blur-xs",
+        "ui:fixed ui:inset-0 ui:z-50 ui:bg-black/10 ui:transition-opacity ui:duration-150 ui:data-ending-style:opacity-0 ui:data-starting-style:opacity-0 ui:supports-backdrop-filter:backdrop-blur-xs",
         className
       )}
       {...props}
@@ -59,7 +59,7 @@ function BaseSheetContent({
         data-slot="sheet-content"
         data-side={side}
         className={cn(
-          "bg-popover text-popover-foreground fixed z-50 flex flex-col gap-4 bg-clip-padding text-sm shadow-lg transition duration-200 ease-in-out data-ending-style:opacity-0 data-starting-style:opacity-0 data-[side=bottom]:inset-x-0 data-[side=bottom]:bottom-0 data-[side=bottom]:h-auto data-[side=bottom]:border-t data-[side=bottom]:data-ending-style:translate-y-10 data-[side=bottom]:data-starting-style:translate-y-10 data-[side=left]:inset-y-0 data-[side=left]:left-0 data-[side=left]:h-full data-[side=left]:w-3/4 data-[side=left]:border-r data-[side=left]:data-ending-style:-translate-x-10 data-[side=left]:data-starting-style:-translate-x-10 data-[side=right]:inset-y-0 data-[side=right]:right-0 data-[side=right]:h-full data-[side=right]:w-3/4 data-[side=right]:border-l data-[side=right]:data-ending-style:translate-x-10 data-[side=right]:data-starting-style:translate-x-10 data-[side=top]:inset-x-0 data-[side=top]:top-0 data-[side=top]:h-auto data-[side=top]:border-b data-[side=top]:data-ending-style:-translate-y-10 data-[side=top]:data-starting-style:-translate-y-10 data-[side=left]:sm:max-w-sm data-[side=right]:sm:max-w-sm",
+          "ui:bg-popover ui:text-popover-foreground ui:fixed ui:z-50 ui:flex ui:flex-col ui:gap-4 ui:bg-clip-padding ui:text-sm ui:shadow-lg ui:transition ui:duration-200 ui:ease-in-out ui:data-ending-style:opacity-0 ui:data-starting-style:opacity-0 ui:data-[side=bottom]:inset-x-0 ui:data-[side=bottom]:bottom-0 ui:data-[side=bottom]:h-auto ui:data-[side=bottom]:border-t ui:data-[side=bottom]:data-ending-style:translate-y-10 ui:data-[side=bottom]:data-starting-style:translate-y-10 ui:data-[side=left]:inset-y-0 ui:data-[side=left]:left-0 ui:data-[side=left]:h-full ui:data-[side=left]:w-3/4 ui:data-[side=left]:border-r ui:data-[side=left]:data-ending-style:-translate-x-10 ui:data-[side=left]:data-starting-style:-translate-x-10 ui:data-[side=right]:inset-y-0 ui:data-[side=right]:right-0 ui:data-[side=right]:h-full ui:data-[side=right]:w-3/4 ui:data-[side=right]:border-l ui:data-[side=right]:data-ending-style:translate-x-10 ui:data-[side=right]:data-starting-style:translate-x-10 ui:data-[side=top]:inset-x-0 ui:data-[side=top]:top-0 ui:data-[side=top]:h-auto ui:data-[side=top]:border-b ui:data-[side=top]:data-ending-style:-translate-y-10 ui:data-[side=top]:data-starting-style:-translate-y-10 ui:data-[side=left]:sm:max-w-sm ui:data-[side=right]:sm:max-w-sm",
           className
         )}
         {...props}>
@@ -70,10 +70,10 @@ function BaseSheetContent({
             render={
               <BaseButton
                 variant="ghost"
-                className="absolute top-3 right-3"
+                className="ui:absolute ui:top-3 ui:right-3"
                 size="icon-sm">
                 <X />
-                <span className="sr-only">Close</span>
+                <span className="ui:sr-only">Close</span>
               </BaseButton>
             }
           />
@@ -90,7 +90,7 @@ function BaseSheetHeader({
   return (
     <div
       data-slot="sheet-header"
-      className={cn("flex flex-col gap-0.5 p-4", className)}
+      className={cn("ui:flex ui:flex-col ui:gap-0.5 ui:p-4", className)}
       {...props}
     />
   );
@@ -103,7 +103,7 @@ function BaseSheetFooter({
   return (
     <div
       data-slot="sheet-footer"
-      className={cn("mt-auto flex flex-col gap-2 p-4", className)}
+      className={cn("ui:mt-auto ui:flex ui:flex-col ui:gap-2 ui:p-4", className)}
       {...props}
     />
   );
@@ -114,7 +114,7 @@ function BaseSheetTitle({ className, ...props }: SheetPrimitive.Title.Props) {
     <SheetPrimitive.Title
       data-slot="sheet-title"
       className={cn(
-        "cn-font-heading text-foreground text-base font-medium",
+        "cn-font-heading ui:text-foreground ui:text-base ui:font-medium",
         className
       )}
       {...props}
@@ -129,7 +129,7 @@ function BaseSheetDescription({
   return (
     <SheetPrimitive.Description
       data-slot="sheet-description"
-      className={cn("text-muted-foreground text-sm", className)}
+      className={cn("ui:text-muted-foreground ui:text-sm", className)}
       {...props}
     />
   );

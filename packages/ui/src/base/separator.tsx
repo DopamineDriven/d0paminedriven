@@ -13,7 +13,7 @@ function BaseSeparator({
       data-slot="separator"
       orientation={orientation}
       className={cn(
-        "bg-border shrink-0 data-horizontal:h-px data-horizontal:w-full data-vertical:w-px data-vertical:self-stretch",
+        "ui:bg-border ui:shrink-0 ui:data-horizontal:h-px ui:data-horizontal:w-full ui:data-vertical:w-px ui:data-vertical:self-stretch",
         className
       )}
       {...props}

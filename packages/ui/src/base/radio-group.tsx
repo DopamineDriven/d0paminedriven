@@ -11,7 +11,7 @@ function BaseRadioGroup({
   return (
     <BaseRadioGroupPrimitive
       data-slot="radio-group"
-      className={cn("grid w-full gap-2", className)}
+      className={cn("ui:grid ui:w-full ui:gap-2", className)}
       {...props}
     />
   );
@@ -25,14 +25,14 @@ function BaseRadioGroupItem({
     <BaseRadioPrimitive.Root
       data-slot="radio-group-item"
       className={cn(
-        "group/radio-group-item peer border-input focus-visible:border-ring focus-visible:ring-ring/50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 aria-invalid:aria-checked:border-primary dark:bg-input/30 dark:aria-invalid:border-destructive/50 dark:aria-invalid:ring-destructive/40 data-checked:border-primary data-checked:bg-primary data-checked:text-primary-foreground dark:data-checked:bg-primary relative flex aspect-square size-4 shrink-0 rounded-full border outline-none after:absolute after:-inset-x-3 after:-inset-y-2 focus-visible:ring-3 disabled:cursor-not-allowed disabled:opacity-50 aria-invalid:ring-3",
+        "ui:group/radio-group-item ui:peer ui:border-input ui:focus-visible:border-ring ui:focus-visible:ring-ring/50 ui:aria-invalid:border-destructive ui:aria-invalid:ring-destructive/20 ui:aria-invalid:aria-checked:border-primary ui:dark:bg-input/30 ui:dark:aria-invalid:border-destructive/50 ui:dark:aria-invalid:ring-destructive/40 ui:data-checked:border-primary ui:data-checked:bg-primary ui:data-checked:text-primary-foreground ui:dark:data-checked:bg-primary ui:relative ui:flex ui:aspect-square ui:size-4 ui:shrink-0 ui:rounded-full ui:border ui:outline-none ui:after:absolute ui:after:-inset-x-3 ui:after:-inset-y-2 ui:focus-visible:ring-3 ui:disabled:cursor-not-allowed ui:disabled:opacity-50 ui:aria-invalid:ring-3",
         className
       )}
       {...props}>
       <BaseRadioPrimitive.Indicator
         data-slot="radio-group-indicator"
-        className="flex size-4 items-center justify-center">
-        <span className="bg-primary-foreground absolute top-1/2 left-1/2 size-2 -translate-x-1/2 -translate-y-1/2 rounded-full" />
+        className="ui:flex ui:size-4 ui:items-center ui:justify-center">
+        <span className="ui:bg-primary-foreground ui:absolute ui:top-1/2 ui:left-1/2 ui:size-2 ui:-translate-x-1/2 ui:-translate-y-1/2 ui:rounded-full" />
       </BaseRadioPrimitive.Indicator>
     </BaseRadioPrimitive.Root>
   );

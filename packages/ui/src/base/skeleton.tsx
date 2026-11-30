@@ -5,7 +5,7 @@ function BaseSkeleton({ className, ...props }: ComponentPropsWithRef<"div">) {
   return (
     <div
       data-slot="skeleton"
-      className={cn("bg-muted animate-pulse rounded-md", className)}
+      className={cn("ui:bg-muted ui:animate-pulse ui:rounded-md", className)}
       {...props}
     />
   );

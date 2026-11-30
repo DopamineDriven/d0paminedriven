@@ -30,7 +30,7 @@ function BaseDialogOverlay({
     <DialogPrimitive.Backdrop
       data-slot="dialog-overlay"
       className={cn(
-        "data-open:animate-in data-open:fade-in-0 data-closed:animate-out data-closed:fade-out-0 fixed inset-0 isolate z-50 bg-black/10 duration-100 supports-backdrop-filter:backdrop-blur-xs",
+        "ui:data-open:animate-in ui:data-open:fade-in-0 ui:data-closed:animate-out ui:data-closed:fade-out-0 ui:fixed ui:inset-0 ui:isolate ui:z-50 ui:bg-black/10 ui:duration-100 ui:supports-backdrop-filter:backdrop-blur-xs",
         className
       )}
       {...props}
@@ -52,7 +52,7 @@ function BaseDialogContent({
       <DialogPrimitive.Popup
         data-slot="dialog-content"
         className={cn(
-          "bg-popover text-popover-foreground ring-foreground/10 data-open:animate-in data-open:fade-in-0 data-open:zoom-in-95 data-closed:animate-out data-closed:fade-out-0 data-closed:zoom-out-95 fixed top-1/2 left-1/2 z-50 grid w-full max-w-[calc(100%-2rem)] -translate-x-1/2 -translate-y-1/2 gap-4 rounded-xl p-4 text-sm ring-1 duration-100 outline-none sm:max-w-sm",
+          "ui:bg-popover ui:text-popover-foreground ui:ring-foreground/10 ui:data-open:animate-in ui:data-open:fade-in-0 ui:data-open:zoom-in-95 ui:data-closed:animate-out ui:data-closed:fade-out-0 ui:data-closed:zoom-out-95 ui:fixed ui:top-1/2 ui:left-1/2 ui:z-50 ui:grid ui:w-full ui:max-w-[calc(100%-2rem)] ui:-translate-x-1/2 ui:-translate-y-1/2 ui:gap-4 ui:rounded-xl ui:p-4 ui:text-sm ui:ring-1 ui:duration-100 ui:outline-none ui:sm:max-w-sm",
           className
         )}
         {...props}>
@@ -63,12 +63,12 @@ function BaseDialogContent({
             render={
               <BaseButton
                 variant="ghost"
-                className="absolute top-2 right-2"
+                className="ui:absolute ui:top-2 ui:right-2"
                 size="icon-sm"
               />
             }>
             <X />
-            <span className="sr-only">Close</span>
+            <span className="ui:sr-only">Close</span>
           </DialogPrimitive.Close>
         )}
       </DialogPrimitive.Popup>
@@ -83,7 +83,7 @@ function BaseDialogHeader({
   return (
     <div
       data-slot="dialog-header"
-      className={cn("flex flex-col gap-2", className)}
+      className={cn("ui:flex ui:flex-col ui:gap-2", className)}
       {...props}
     />
   );
@@ -101,7 +101,7 @@ function BaseDialogFooter({
     <div
       data-slot="dialog-footer"
       className={cn(
-        "bg-muted/50 -mx-4 -mb-4 flex flex-col-reverse gap-2 rounded-b-xl border-t p-4 sm:flex-row sm:justify-end",
+        "ui:bg-muted/50 ui:-mx-4 ui:-mb-4 ui:flex ui:flex-col-reverse ui:gap-2 ui:rounded-b-xl ui:border-t ui:p-4 ui:sm:flex-row ui:sm:justify-end",
         className
       )}
       {...props}>
@@ -120,7 +120,7 @@ function BaseDialogTitle({ className, ...props }: DialogPrimitive.Title.Props) {
     <DialogPrimitive.Title
       data-slot="dialog-title"
       className={cn(
-        "font-heading text-base leading-none font-medium",
+        "ui:font-heading ui:text-base ui:leading-none ui:font-medium",
         className
       )}
       {...props}
@@ -136,7 +136,7 @@ function BaseDialogDescription({
     <DialogPrimitive.Description
       data-slot="dialog-description"
       className={cn(
-        "text-muted-foreground *:[a]:hover:text-foreground text-sm *:[a]:underline *:[a]:underline-offset-3",
+        "ui:text-muted-foreground ui:*:[a]:hover:text-foreground ui:text-sm ui:*:[a]:underline ui:*:[a]:underline-offset-3",
         className
       )}
       {...props}

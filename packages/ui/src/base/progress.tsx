@@ -13,7 +13,7 @@ function BaseProgress({
     <ProgressPrimitive.Root
       value={value}
       data-slot="progress"
-      className={cn("flex flex-wrap gap-3", className)}
+      className={cn("ui:flex ui:flex-wrap ui:gap-3", className)}
       {...props}>
       {children}
       <BaseProgressTrack>
@@ -30,7 +30,7 @@ function BaseProgressTrack({
   return (
     <ProgressPrimitive.Track
       className={cn(
-        "bg-muted relative flex h-1 w-full items-center overflow-x-hidden rounded-full",
+        "ui:bg-muted ui:relative ui:flex ui:h-1 ui:w-full ui:items-center ui:overflow-x-hidden ui:rounded-full",
         className
       )}
       data-slot="progress-track"
@@ -46,7 +46,7 @@ function BaseProgressIndicator({
   return (
     <ProgressPrimitive.Indicator
       data-slot="progress-indicator"
-      className={cn("bg-primary h-full transition-all", className)}
+      className={cn("ui:bg-primary ui:h-full ui:transition-all", className)}
       {...props}
     />
   );
@@ -58,7 +58,7 @@ function BaseProgressLabel({
 }: ProgressPrimitive.Label.Props) {
   return (
     <ProgressPrimitive.Label
-      className={cn("text-sm font-medium", className)}
+      className={cn("ui:text-sm ui:font-medium", className)}
       data-slot="progress-label"
       {...props}
     />
@@ -72,7 +72,7 @@ function BaseProgressValue({
   return (
     <ProgressPrimitive.Value
       className={cn(
-        "text-muted-foreground ml-auto text-sm tabular-nums",
+        "ui:text-muted-foreground ui:ml-auto ui:text-sm ui:tabular-nums",
         className
       )}
       data-slot="progress-value"

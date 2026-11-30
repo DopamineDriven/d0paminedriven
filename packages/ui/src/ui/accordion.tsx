@@ -17,7 +17,7 @@ function AccordionItem({ className, ...props }: AccordionProps<"Item">) {
   return (
     <AccordionPrimitive.Item
       data-slot="accordion-item"
-      className={cn("border-b first:border-b-0", className)}
+      className={cn("ui:border-b ui:first:border-b-0", className)}
       {...props}
     />
   );
@@ -29,16 +29,16 @@ function AccordionTrigger({
   ...props
 }: AccordionProps<"Trigger">) {
   return (
-    <AccordionPrimitive.Header className="flex">
+    <AccordionPrimitive.Header className="ui:flex">
       <AccordionPrimitive.Trigger
         data-slot="accordion-trigger"
         className={cn(
-          "text-foreground flex flex-1 items-start justify-between py-4 text-sm font-medium transition-all hover:underline disabled:pointer-events-none disabled:opacity-50 [&[data-state=open]>svg]:rotate-180",
+          "ui:text-foreground ui:flex ui:flex-1 ui:items-start ui:justify-between ui:py-4 ui:text-sm ui:font-medium ui:transition-all ui:hover:underline ui:disabled:pointer-events-none ui:disabled:opacity-50 ui:[&[data-state=open]>svg]:rotate-180",
           className
         )}
         {...props}>
         {children}
-        <ChevronDown className="text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200" />
+        <ChevronDown className="ui:text-muted-foreground ui:pointer-events-none ui:size-4 ui:shrink-0 ui:translate-y-0.5 ui:transition-transform ui:duration-200" />
       </AccordionPrimitive.Trigger>
     </AccordionPrimitive.Header>
   );
@@ -52,9 +52,9 @@ function AccordionContent({
   return (
     <AccordionPrimitive.Content
       data-slot="accordion-content"
-      className="data-[state=closed]:animate-accordion-up data-[state=open]:animate-accordion-down overflow-hidden text-sm"
+      className="ui:data-[state=closed]:animate-accordion-up ui:data-[state=open]:animate-accordion-down ui:overflow-hidden ui:text-sm"
       {...props}>
-      <div className={cn("pt-0 pb-4", className)}>{children}</div>
+      <div className={cn("ui:pt-0 ui:pb-4", className)}>{children}</div>
     </AccordionPrimitive.Content>
   );
 }
