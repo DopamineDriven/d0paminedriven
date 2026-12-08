@@ -9,7 +9,7 @@
         "src/**/*.tsx",
         "tsconfig.json",
         "package.json",
-        "eslint.config.ts",
+        "oxlint.config.ts",
         "tsup.config.ts"
       ]
     }

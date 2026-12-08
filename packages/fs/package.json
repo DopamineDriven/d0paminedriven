@@ -1,6 +1,6 @@
 {
   "name": "@d0paminedriven/fs",
-  "version": "12.11.0",
+  "version": "12.12.0",
   "homepage": "https://github.com/DopamineDriven/d0paminedriven/blob/master/packages/fs/README.md",
   "author": "Andrew Ross",
   "description": "convenient fs helpers",
@@ -183,7 +183,7 @@
   "scripts": {
     "build": "tsdown",
     "dev": "pnpm build",
-    "lint": "eslint",
+    "lint": "oxlint",
     "clean": "git clean -xdf .turbo dist node_modules",
     "fix": "npm pkg fix",
     "test": "node --test --import tsx --test-reporter spec",
@@ -197,19 +197,18 @@
     "fflate": "catalog:fflate"
   },
   "devDependencies": {
-    "@d0paminedriven/eslint-config": "workspace:*",
+    "@d0paminedriven/oxlint": "workspace:*",
     "@d0paminedriven/prettier-config": "workspace:*",
     "@d0paminedriven/tsconfig": "workspace:*",
     "@types/node": "catalog:node",
     "dotenv-cli": "catalog:dotenv",
-    "eslint": "catalog:eslint",
-    "jiti": "catalog:jiti",
+    "oxlint": "catalog:ox",
     "prettier": "catalog:prettier",
     "tsdown": "catalog:tsdown",
     "tslib": "catalog:tslib",
+    "tsrs": "catalog:tsrs",
     "tsx": "catalog:tsx",
-    "typescript": "catalog:ts",
-    "typescript-eslint": "catalog:tseslint"
+    "typescript": "catalog:ts"
   },
   "prettier": "@d0paminedriven/prettier-config"
 }

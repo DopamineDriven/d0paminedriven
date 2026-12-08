@@ -10,7 +10,7 @@
     "build": "next build",
     "format": "prettier --write \"**/*.{ts,tsx,cts,mts,js,jsx,mjs,cjs,json,yaml,yml,css,html,md,mdx,graphql,gql}\" --ignore-unknown --cache",
     "start": "next start",
-    "lint": "eslint",
+    "lint": "oxlint",
     "typecheck": "tsgo --noEmit",
     "typegen": "next typegen"
   },
@@ -40,8 +40,7 @@
     "js-cookie": "catalog:cookies",
     "motion": "catalog:motion",
     "motion-dom": "catalog:motion",
-    "motion-plus": "npm:@motionplus/core@^5.0.0",
-    "motion-plus-dom": "catalog:motion",
+    "motion-plus": "npm:@motionplus/core@^6.0.0",
     "motion-utils": "catalog:motion",
     "next": "catalog:next",
     "next-themes": "catalog:next",
@@ -53,7 +52,7 @@
     "vaul": "catalog:react"
   },
   "devDependencies": {
-    "@d0paminedriven/eslint-config": "workspace:*",
+    "@d0paminedriven/oxlint": "workspace:*",
     "@d0paminedriven/fs": "catalog:dd",
     "@d0paminedriven/prettier-config": "workspace:*",
     "@d0paminedriven/tsconfig": "workspace:*",
@@ -73,8 +72,7 @@
     "babel-plugin-react-compiler": "catalog:babel",
     "dotenv": "catalog:dotenv",
     "dotenv-expand": "catalog:dotenv",
-    "eslint": "catalog:eslint",
-    "jiti": "catalog:jiti",
+    "oxlint": "catalog:ox",
     "jsdom": "catalog:jsdom",
     "postcss": "catalog:styles",
     "postcss-load-config": "catalog:styles",
@@ -83,9 +81,9 @@
     "tailwindcss": "catalog:tw",
     "tailwindcss-motion": "catalog:tw",
     "tslib": "catalog:tslib",
+    "tsrs": "catalog:tsrs",
     "tsx": "catalog:tsx",
     "typescript": "catalog:ts",
-    "typescript-eslint": "catalog:tseslint",
     "vitest": "catalog:vitest"
   }
 }

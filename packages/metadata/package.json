@@ -85,7 +85,7 @@
     "./types/utils": "./dist/types/utils.js"
   },
   "scripts": {
-    "lint": "eslint",
+    "lint": "oxlint",
     "dev": "pnpm build",
     "prebuild": "rm -rf dist",
     "build": "tsdown",
@@ -102,15 +102,15 @@
   },
   "devDependencies": {
     "@d0paminedriven/fs": "catalog:dd",
-    "@d0paminedriven/eslint-config": "workspace:*",
+    "@d0paminedriven/oxlint": "workspace:*",
     "@d0paminedriven/prettier-config": "workspace:*",
     "@d0paminedriven/tsconfig": "workspace:*",
     "@types/node": "catalog:node",
-    "eslint": "catalog:eslint",
-    "jiti": "catalog:jiti",
+    "oxlint": "catalog:ox",
     "prettier": "catalog:prettier",
     "tsdown": "catalog:tsdown",
     "tslib": "catalog:tslib",
+    "tsrs": "catalog:tsrs",
     "tsx": "catalog:tsx",
     "typescript": "catalog:ts"
   },

@@ -130,7 +130,7 @@ clean_house() {
 # Function to build specific packages
 build_targeted() {
     local build_order=(
-        "@d0paminedriven/eslint-config"
+        "@d0paminedriven/oxlint"
         "@d0paminedriven/prettier-config"
         "@d0paminedriven/vitest-config"
         "@d0paminedriven/chess-icons"

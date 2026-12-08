@@ -32,7 +32,7 @@
   "scripts": {
     "build": "tsdown",
     "clean": "git clean -xdf .turbo node_modules dist",
-    "lint": "eslint",
+    "lint": "oxlint",
     "format": "prettier --check . --ignore-path ../../.gitignore",
     "typecheck": "tsgo --noEmit"
   },
@@ -42,15 +42,14 @@
     "prettier-plugin-tailwindcss": "catalog:prettier"
   },
   "devDependencies": {
-    "@d0paminedriven/eslint-config": "workspace:*",
+    "@d0paminedriven/oxlint": "workspace:*",
     "@d0paminedriven/tsconfig": "workspace:*",
     "@types/node": "catalog:node",
-    "eslint": "catalog:eslint",
-    "jiti": "catalog:jiti",
+    "oxlint": "catalog:ox",
     "tsdown": "catalog:tsdown",
     "tslib": "catalog:tslib",
     "tsx": "catalog:tsx",
-    "typescript-eslint": "catalog:tseslint",
+    "tsrs": "catalog:tsrs",
     "typescript": "catalog:ts"
   },
   "prettier": "@d0paminedriven/prettier-config"

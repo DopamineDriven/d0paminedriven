@@ -10,7 +10,7 @@
         "tsconfig.json",
         "package.json",
         "postcss.config.mjs",
-        "eslint.config.ts",
+        "oxlint.config.ts",
         "tsdown.config.ts"
       ]
     }

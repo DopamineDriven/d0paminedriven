@@ -81,7 +81,7 @@
     "./ui/scatter-text": "./dist/ui/scatter-text.js"
   },
   "scripts": {
-    "lint": "eslint",
+    "lint": "oxlint",
     "dev": "pnpm build",
     "prebuild": "rm -rf dist",
     "postbuild": "tsx src/services/postbuild.ts flag-check",
@@ -99,12 +99,11 @@
     "lodash.throttle": "catalog:lodash",
     "motion": "catalog:motion",
     "motion-dom": "catalog:motion",
-    "motion-plus": "npm:@motionplus/core@^5.0.0",
-    "motion-plus-dom": "catalog:motion",
+    "motion-plus": "npm:@motionplus/core@^6.0.0",
     "motion-utils": "catalog:motion"
   },
   "devDependencies": {
-    "@d0paminedriven/eslint-config": "workspace:*",
+    "@d0paminedriven/oxlint": "workspace:*",
     "@d0paminedriven/fs": "catalog:dd",
     "@d0paminedriven/prettier-config": "workspace:*",
     "@d0paminedriven/tsconfig": "workspace:*",
@@ -117,8 +116,7 @@
     "@types/react": "catalog:react",
     "autoprefixer": "catalog:styles",
     "clsx": "catalog:clsx",
-    "eslint": "catalog:eslint",
-    "jiti": "catalog:jiti",
+    "oxlint": "catalog:ox",
     "jsdom": "catalog:jsdom",
     "postcss": "catalog:styles",
     "postcss-import": "catalog:styles",
@@ -131,9 +129,9 @@
     "tailwindcss": "catalog:tw",
     "tsdown": "catalog:tsdown",
     "tslib": "catalog:tslib",
+    "tsrs": "catalog:tsrs",
     "tsx": "catalog:tsx",
     "typescript": "catalog:ts",
-    "typescript-eslint": "catalog:tseslint",
     "unplugin-lightningcss": "catalog:lightningcss",
     "vitest": "catalog:vitest"
   },

@@ -2,10 +2,10 @@
   "extends": "@d0paminedriven/tsconfig/node-pkg.json",
   "compilerOptions": {
     "tsBuildInfoFile": "node_modules/.cache/tsbuildinfo.json",
-    "types": ["*"],
     "sourceMap": false,
-    "declarationMap": false
+    "declarationMap": false,
+    "types": ["*"]
   },
-  "include": ["**/*.ts"],
+  "include": ["."],
   "exclude": ["node_modules"]
 }
