@@ -56,8 +56,6 @@ export class FsBase extends MimeService {
     return resolve(...path);
   }
 
-
-
   public parseDotEnv() {
     const env = expand.expand(this.env);
     if (typeof env !== "undefined") {
@@ -70,8 +68,6 @@ export class FsBase extends MimeService {
       throw new Error("env returned undefined");
     }
   }
-
-
 
   public isHomeTargeted(path: string) {
     if (/^(~\/\.?)$/g.test(path)) {
@@ -162,7 +158,22 @@ export class FsBase extends MimeService {
    * in this scenario, both `./.turbo` and `.turbo` will return true if the directory exists
    *
    */
+
   public exists<const T extends string | readonly string[] = string>(
+    target: T
+  ) {
+    const path =
+      typeof target !== "string"
+        ? this.absPath(target)
+        : /\//.test(target)
+          ? relative(this.cwd, target)
+          : resolve(join(this.cwd, target));
+    return fsSync.existsSync(path);
+  }
+  /**
+   * @deprecated
+   */
+  public existsDONOTUSE<const T extends string | readonly string[] = string>(
     target: T
   ) {
     if (
