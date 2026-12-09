@@ -37,7 +37,7 @@
     "./*": "./dist/*.js"
   },
   "scripts": {
-    "lint": "eslint",
+    "lint": "oxlint",
     "dev": "pnpm build",
     "prebuild": "rm -rf dist",
     "_postbuild": "tsx src/services/postbuild.ts flag-check",
@@ -70,7 +70,7 @@
     "yaml": "catalog:yaml"
   },
   "devDependencies": {
-    "@d0paminedriven/eslint-config": "workspace:*",
+    "@d0paminedriven/oxlint": "workspace:*",
     "@d0paminedriven/prettier-config": "workspace:*",
     "@d0paminedriven/tsconfig": "workspace:*",
     "@tsdown/css": "catalog:tsdown",
@@ -82,8 +82,7 @@
     "@types/react-dom": "catalog:react",
     "@types/unist": "catalog:unist",
     "autoprefixer": "catalog:styles",
-    "eslint": "catalog:eslint",
-    "jiti": "catalog:jiti",
+    "oxlint": "catalog:ox",
     "jsdom": "catalog:jsdom",
     "postcss": "catalog:styles",
     "prettier": "catalog:prettier",
@@ -91,6 +90,7 @@
     "react-dom": "catalog:react",
     "tsdown": "catalog:tsdown",
     "tslib": "catalog:tslib",
+    "tsrs": "catalog:tsrs",
     "tsx": "catalog:tsx",
     "typescript": "catalog:ts",
     "unist-util-remove": "catalog:unist",

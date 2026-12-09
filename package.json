@@ -16,9 +16,10 @@
     "build:mdx": "turbo build --filter=@d0paminedriven/mdx",
     "build:metadata": "turbo build --filter=@d0paminedriven/metadata",
     "build:motion": "turbo build --filter=@d0paminedriven/motion",
+    "build:oxlint": "turbo build --filter=@d0paminedriven/oxlint",
     "build:pdf-internals": "turbo build --filter=@d0paminedriven/pdf-internals",
     "build:prettier": "turbo build --filter=@d0paminedriven/prettier-config",
-    "build:targeted": "pnpm install && pnpm build:eslint && pnpm build:prettier && pnpm build:vitest && pnpm build:type-utils && pnpm build:chess-icons && pnpm build:icons && pnpm build:fs && pnpm build:iso-3166-1 && pnpm build:types && pnpm build:metadata && pnpm build:turbogen && pnpm build:ui && pnpm build:motion",
+    "build:targeted": "pnpm install && pnpm build:oxlint && pnpm build:prettier && pnpm build:vitest && pnpm build:type-utils && pnpm build:chess-icons && pnpm build:icons && pnpm build:fs && pnpm build:iso-3166-1 && pnpm build:types && pnpm build:metadata && pnpm build:turbogen && pnpm build:ui && pnpm build:motion",
     "build:turbogen": "turbo build --filter=@d0paminedriven/turbogen",
     "build:type-utils": "turbo build --filter=@d0paminedriven/type-utils",
     "build:types": "turbo build --filter=@d0paminedriven/types",
@@ -42,15 +43,17 @@
     "motion:version": "bash ./motion-version.sh"
   },
   "devDependencies": {
-    "@biomejs/biome": "catalog:biome",
     "@changesets/cli": "catalog:utils",
+    "@d0paminedriven/oxlint": "workspace:*",
     "@d0paminedriven/prettier-config": "workspace:*",
+    "@d0paminedriven/tsconfig": "workspace:*",
     "@types/node": "catalog:node",
-
     "dotenv": "catalog:dotenv",
-    "eslint": "catalog:eslint",
     "husky": "catalog:utils",
+    "oxfmt": "catalog:ox",
+    "oxlint": "catalog:ox",
     "prettier": "catalog:prettier",
+    "tsrs": "catalog:tsrs",
     "tsx": "catalog:tsx",
     "turbo": "catalog:turbo",
     "typescript": "catalog:ts"

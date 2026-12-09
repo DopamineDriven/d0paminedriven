@@ -46,7 +46,7 @@
     "./types": "./dist/types/index.js"
   },
   "scripts": {
-    "lint": "eslint",
+    "lint": "oxlint",
     "dev": "pnpm build",
     "typecheck": "tsgo --noEmit",
     "prebuild": "rm -rf dist",
@@ -60,14 +60,13 @@
   },
   "devDependencies": {
     "@d0paminedriven/fs": "catalog:dd",
-    "@d0paminedriven/eslint-config": "workspace:*",
+    "@d0paminedriven/oxlint": "workspace:*",
     "@d0paminedriven/prettier-config": "workspace:*",
     "@d0paminedriven/tsconfig": "workspace:*",
     "@types/node": "catalog:node",
     "@types/react": "catalog:react",
     "@types/react-dom": "catalog:react",
-    "eslint": "catalog:eslint",
-    "jiti": "catalog:jiti",
+    "oxlint": "catalog:ox",
     "prettier": "catalog:prettier",
     "react": "catalog:react",
     "react-dom": "catalog:react",
@@ -75,9 +74,9 @@
     "rolldown-plugin-dts": "catalog:rolldown",
     "tsdown": "catalog:tsdown",
     "tslib": "catalog:tslib",
+    "tsrs": "catalog:tsrs",
     "tsx": "catalog:tsx",
-    "typescript": "catalog:ts",
-    "typescript-eslint": "catalog:tseslint"
+    "typescript": "catalog:ts"
   },
   "prettier": "@d0paminedriven/prettier-config"
 }
