@@ -30,9 +30,10 @@ catalogs:
   cva:
     class-variance-authority: ^0.7.1
   dd:
-    "@d0paminedriven/fs": ^12.11.0
+    "@d0paminedriven/fs": ^12.12.0
     "@d0paminedriven/mimedown": ^0.14.0
     "@d0paminedriven/pdfdown": ^0.23.0
+    "@d0paminedriven/type-utils": ^1.3.0
   dotenv:
     dotenv: ^18.0.10
     dotenv-cli: ^11.1.0
@@ -42,7 +43,7 @@ catalogs:
   geist:
     geist: ^1.9.2
   glob:
-    glob: ^15.0.2
+    glob: ^15.0.3
   gradient:
     gradient-string: ^3.0.0
     "@types/gradient-string": ^1.1.6
@@ -55,7 +56,7 @@ catalogs:
   jiti:
     jiti: ^2.7.0
   jose:
-    jose: ^6.3.0
+    jose: ^6.3.1
   jsdom:
     "@types/jsdom": ^30.0.0
     jsdom: ^31.0.1
@@ -73,19 +74,17 @@ catalogs:
     "@mdx-js/react": ^3.1.1
     "@types/mdx": ^2.0.14
   motion:
-    motion: ^15.0.1
-    motion-dom: ^15.0.1
+    motion: ^15.0.2
+    motion-dom: ^15.0.2
     motion-utils: ^15.0.0
   nanoid:
     nanoid: ^6.0.2
   next:
     next: ^16.5.1
-    eslint-config-next: ^16.5.1
     next-themes: ^0.4.6
-    "@next/eslint-plugin-next": ^16.5.1
   node:
     "@types/node": ^26.6.11
-    node-html-parser: ^9.0.15
+    node-html-parser: ^9.0.17
     nodemon: ^3.1.14
   nyc:
     nyc: ^18.0.0
@@ -144,7 +143,7 @@ catalogs:
     remark-rehype: ^11.1.2
   rolldown:
     rolldown: ^1.4.0
-    rolldown-plugin-dts: ^0.30.4
+    rolldown-plugin-dts: ^0.30.5
     rolldown-plugin-wasm: ^0.3.2
   sharp:
     sharp: ^0.35.6
@@ -159,18 +158,18 @@ catalogs:
   swr:
     swr: ^2.5.1
   tanstack:
-    "@tanstack/react-virtual": ^3.14.32
+    "@tanstack/react-virtual": ^3.14.33
   test:
     "@playwright/test": ^1.65.2
   ts:
     typescript: ^7.1.0-beta
   tsdown:
-    tsdown: ^0.23.8
-    "@tsdown/css": ^0.23.8
+    tsdown: ^0.23.9
+    "@tsdown/css": ^0.23.9
   tslib:
     tslib: ^2.9.1
   tsrs:
-    tsrs: ^7.1.0-rc.1
+    tsrs: ^7.1.0-rc.2
   tsx:
     tsx: ^4.23.15
   turbo:
@@ -201,7 +200,7 @@ catalogs:
     vfile: ^6.0.3
   vite:
     "@vitejs/plugin-react": ^6.3.1
-    vite: ^8.4.1
+    vite: ^8.4.2
   vitest:
     "@vitest/coverage-istanbul": ^5.1.2
     "@vitest/ui": ^5.1.2

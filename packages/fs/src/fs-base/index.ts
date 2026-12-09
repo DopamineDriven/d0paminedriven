@@ -1,13 +1,20 @@
 import fsSync from "node:fs";
-import { devNull, EOL, homedir as casadir, machine as osmachine, hostname, tmpdir } from "node:os";
+import {
+  homedir as casadir,
+  devNull,
+  EOL,
+  hostname,
+  machine as osmachine,
+  tmpdir
+} from "node:os";
 import { join, relative, resolve } from "node:path";
 import { Readable } from "node:stream";
 import { ReadableStream as WebReadableStream } from "node:stream/web";
-import * as dotenv from "dotenv";
-import expand from "dotenv-expand";
 import type { ReadDirOptions } from "@/types/index.ts";
 import type { AsyncIter, Streamable } from "@/types/stream.ts";
 import { MimeService } from "@/mime/index.ts";
+import * as dotenv from "dotenv";
+import expand from "dotenv-expand";
 
 export class FsBase extends MimeService {
   constructor(public cwd: string) {
@@ -21,7 +28,7 @@ export class FsBase extends MimeService {
     else return casadir();
   }
   public get platform() {
-    return process.platform
+    return process.platform;
   }
   public get hostname() {
     return hostname();
@@ -43,9 +50,13 @@ export class FsBase extends MimeService {
     return relative(this.cwd, path);
   }
 
-  public absPath<const T extends readonly string[] = readonly string[]>(path: T) {
+  public absPath<const T extends readonly string[] = readonly string[]>(
+    path: T
+  ) {
     return resolve(...path);
   }
+
+
 
   public parseDotEnv() {
     const env = expand.expand(this.env);
@@ -59,6 +70,8 @@ export class FsBase extends MimeService {
       throw new Error("env returned undefined");
     }
   }
+
+
 
   public isHomeTargeted(path: string) {
     if (/^(~\/\.?)$/g.test(path)) {
@@ -149,26 +162,52 @@ export class FsBase extends MimeService {
    * in this scenario, both `./.turbo` and `.turbo` will return true if the directory exists
    *
    */
-  public exists<const T extends string>(target: T) {
-    if (!/\//gm.test(target)) {
-      if (/\./g.test(target)) {
-        return fsSync.existsSync(resolve(join(this.cwd, target)));
+  public exists<const T extends string | readonly string[] = string>(
+    target: T
+  ) {
+    if (
+      !/\//gm.test(typeof target === "string" ? target : this.absPath(target))
+    ) {
+      if (
+        /\./g.test(typeof target === "string" ? target : this.absPath(target))
+      ) {
+        return fsSync.existsSync(
+          typeof target === "string"
+            ? resolve(join(this.cwd, target))
+            : this.absPath(target)
+        );
       } else {
-        const statsSync = fsSync.statSync(resolve(join(this.cwd, target)), {
-          throwIfNoEntry: false
-        });
+        const statsSync = fsSync.statSync(
+          typeof target === "string"
+            ? resolve(join(this.cwd, target))
+            : this.absPath(target),
+          {
+            throwIfNoEntry: false
+          }
+        );
         const isDir = statsSync?.isDirectory();
         if (isDir) {
           return isDir;
         } else return false;
       }
     } else {
-      if (/\./g.test(target)) {
-        return fsSync.existsSync(relative(this.cwd ?? process.cwd(), target));
+      if (
+        /\./g.test(typeof target === "string" ? target : this.absPath(target))
+      ) {
+        return fsSync.existsSync(
+          typeof target === "string"
+            ? relative(this.cwd, target)
+            : this.absPath(target)
+        );
       } else {
-        const statsSync = fsSync.statSync(relative(this.cwd, target), {
-          throwIfNoEntry: false
-        });
+        const statsSync = fsSync.statSync(
+          typeof target === "string"
+            ? relative(this.cwd, target)
+            : this.absPath(target),
+          {
+            throwIfNoEntry: false
+          }
+        );
         const isDir = statsSync?.isDirectory();
         if (isDir) {
           return isDir;
@@ -211,9 +250,7 @@ export class FsBase extends MimeService {
   public handleBuffStrArrUnion<
     const T extends (string | Buffer)[] | readonly (string | Buffer)[]
   >(arr: T) {
-    return arr.map(v =>
-      Buffer.isBuffer(v) ? Buffer.from(v).toString("utf-8") : v
-    );
+    return arr.map(v => (Buffer.isBuffer(v) ? v.toString("utf-8") : v));
   }
 
   /**
@@ -238,7 +275,7 @@ export class FsBase extends MimeService {
    *
    * @returns an array of strings representing the contents of the directory
    */
-  public readDir<const T extends string>(
+  public readDir<const T extends string | readonly string[] = string>(
     path: T,
     options: ReadDirOptions = {
       recursive: true,
@@ -246,16 +283,22 @@ export class FsBase extends MimeService {
       encoding: "utf-8"
     }
   ) {
-    if (this.isRootPathTargeted(path)) {
-      return this.handleBuffStrArrUnion(
-        fsSync.readdirSync(resolve(join(this.cwd, "./")), { ...options })
-      );
+    if (typeof path === "string") {
+      if (this.isRootPathTargeted(path)) {
+        return this.handleBuffStrArrUnion(
+          fsSync.readdirSync(resolve(join(this.cwd, "./")), { ...options })
+        );
+      } else {
+        return this.handleBuffStrArrUnion(
+          fsSync.readdirSync(
+            relative((this.cwd ??= process.cwd()), path),
+            options
+          ) satisfies (string | Buffer)[]
+        );
+      }
     } else {
       return this.handleBuffStrArrUnion(
-        fsSync.readdirSync(
-          relative((this.cwd ??= process.cwd()), path),
-          options
-        ) satisfies (string | Buffer)[]
+        fsSync.readdirSync(this.absPath(path), options)
       );
     }
   }

@@ -25,7 +25,7 @@ export class FsAtomic extends FsBase {
     path: T,
     options: MkDirSyncOptions = { mode: 0o777, recursive: true }
   ) {
-    return fsSync.mkdirSync(relative(this.cwd, path), options);
+    return fsSync.mkdirSync(this.relPath(path), options);
   }
 
   public mkdirSyncAbs<const T extends readonly string[] = readonly string[]>(
@@ -44,15 +44,19 @@ export class FsAtomic extends FsBase {
       return this.mkdirSync(path, options);
     }
   }
-
-  public fileToBuffer = <const T extends string>(path: T) =>
-    Buffer.from(fsSync.readFileSync(relative(this.cwd, path)).toJSON().data);
-
+  /** string for relative, string[] for absolute; defaults to relative */
+  public fileToBuffer = <const T extends string | readonly string[] = string>(
+    path: T
+  ) => {
+    if (typeof path !=="string") {
+      return (fsSync.readFileSync(this.absPath(path)));
+    } else return (fsSync.readFileSync(this.relPath(path)));
+  };
   public fileToBufferAsync = async <const T extends string>(path: T) => {
     return await fsAsync.readFile(relative(this.cwd, path));
   };
 
-  public dirContainsDir<const From extends string, const To extends string>(
+  public dirContainsDir<const From extends string | readonly string[] = string, const To extends string = string>(
     readDir: From,
     targetDir: To,
     options?: ReadDirOptions

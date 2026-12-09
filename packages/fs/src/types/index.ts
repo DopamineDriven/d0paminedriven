@@ -1,7 +1,7 @@
-import Stream from "stream";
-import type { ObjectEncodingOptions } from "fs";
-import { DocMetadataExtractor } from "@/docs/index.ts";
-import { ImgMetadataExtractor } from "@/images/index.ts";
+import type { DocMetadataExtractor } from "@/docs/index.ts";
+import type { ImgMetadataExtractor } from "@/images/index.ts";
+import type { ObjectEncodingOptions } from "node:fs";
+import type Stream from "stream";
 
 export type BufferEncodingUnion = Exclude<
   CTR<ObjEncodingOptions, "encoding">["encoding"],
@@ -96,8 +96,7 @@ export type ArrayBufferView = DataView | TypedArray;
 export type IOType = "overlapped" | "pipe" | "ignore" | "inherit";
 
 export type StdioOptions =
-  | IOType
-  | (IOType | "ipc" | import("stream").Stream | number | null | undefined)[];
+  IOType | (IOType | "ipc" | Stream | number | null | undefined)[];
 
 export interface CommonExecOptions extends CommonOptions {
   input?: string | ArrayBufferView | undefined;
@@ -172,10 +171,7 @@ export type WriteStreamOptions = XOR<
 >;
 
 export type WriteableDataType =
-  | string
-  | Buffer
-  | NodeJS.TypedArray
-  | NodeJS.NonSharedDataView;
+  string | Buffer | NodeJS.TypedArray | NodeJS.NonSharedDataView;
 export type WriteFileAsyncDataType =
   | string
   | NodeJS.ArrayBufferView
@@ -300,7 +296,7 @@ export type Without<T, U> = { [P in Exclude<keyof T, keyof U>]?: never };
 export type XOR<T, U> =
   [T, U] extends [object, object]
     ? (Without<T, U> & U) | (Without<U, T> & T)
-    : T | U
+    : T | U;
 
 /**
  * Conditional to Required
@@ -597,12 +593,7 @@ export interface PresentationDocSpecs {
 }
 
 export type PdfCommonImagesUnion =
-  | "jpeg"
-  | "jpeg2000"
-  | "png-like"
-  | "ccitt-fax"
-  | "jbig2"
-  | "inline";
+  "jpeg" | "jpeg2000" | "png-like" | "ccitt-fax" | "jbig2" | "inline";
 export type PdfImageCoverEstUnion = "none" | "moderate" | "minimal" | "heavy";
 
 export interface PdfImageAnalysisMetadata {
@@ -686,12 +677,7 @@ export interface ExtractorHardenedOptions extends ExtractorOptions {
   debug?: boolean;
 }
 export type CommonDiscriminants =
-  | "type"
-  | "kind"
-  | "event"
-  | "tag"
-  | "_tag"
-  | "__typename";
+  "type" | "kind" | "event" | "tag" | "_tag" | "__typename";
 
 export type LiteralUnion<TKnown extends string> = TKnown | (string & {});
 
@@ -708,3 +694,24 @@ export type UnionToRecord<
 > = {
   [K in TDiscriminant]: Extract<TUnion, { type: K }>;
 };
+
+export type AppendFileOpts =
+  | NodeJS.BufferEncoding
+  | null
+  | {
+      encoding?: NodeJS.BufferEncoding | null | undefined;
+      mode?: (string | number) | undefined;
+      flag?: (string | number) | undefined;
+      flush?: boolean | undefined;
+    };
+
+export type AppendFileSyncOpts =
+  | NodeJS.BufferEncoding
+  | null
+  | {
+      signal?: AbortSignal;
+      encoding?: NodeJS.BufferEncoding | null | undefined;
+      mode?: (string | number) | undefined;
+      flag?: string | undefined;
+      flush?: boolean | undefined;
+    };
