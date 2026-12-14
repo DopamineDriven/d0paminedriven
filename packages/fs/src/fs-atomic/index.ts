@@ -7,6 +7,7 @@ import type {
   MkDirSyncOptions,
   NoParamCallback,
   ReadDirOptions,
+  ReadFileAsyncOptions,
   RmOptions
 } from "@/types/index.ts";
 import { FsBase } from "@/fs-base/index.ts";
@@ -21,11 +22,13 @@ export class FsAtomic extends FsBase {
     ...options
   }: ExecuteCommandProps<T>) => Buffer.from(execSync(command, { ...options }));
 
-  public mkdirSync<const T extends string>(
+  public mkdirSync<const T extends string | readonly string[] = string>(
     path: T,
     options: MkDirSyncOptions = { mode: 0o777, recursive: true }
   ) {
-    return fsSync.mkdirSync(this.relPath(path), options);
+    if (typeof path !== "string") {
+      return fsSync.mkdirSync(this.absPath(path), options);
+    } else return fsSync.mkdirSync(this.relPath(path), options);
   }
 
   public mkdirSyncAbs<const T extends readonly string[] = readonly string[]>(
@@ -35,7 +38,7 @@ export class FsAtomic extends FsBase {
     return fsSync.mkdirSync(this.absPath(path), options);
   }
 
-  public generateDirIfDNE<const T extends string>(
+  public generateDirIfDNE<const T extends string | readonly string[] = string>(
     path: T,
     options: MkDirSyncOptions = { mode: 0o777, recursive: true }
   ) {
@@ -45,28 +48,35 @@ export class FsAtomic extends FsBase {
     }
   }
   /** string for relative, string[] for absolute; defaults to relative */
-  public fileToBuffer = <const T extends string | readonly string[] = string>(
-    path: T
-  ) => {
-    if (typeof path !=="string") {
-      return (fsSync.readFileSync(this.absPath(path)));
-    } else return (fsSync.readFileSync(this.relPath(path)));
-  };
-  public fileToBufferAsync = async <const T extends string>(path: T) => {
-    return await fsAsync.readFile(relative(this.cwd, path));
-  };
-
-  public dirContainsDir<const From extends string | readonly string[] = string, const To extends string = string>(
-    readDir: From,
-    targetDir: To,
-    options?: ReadDirOptions
+  public fileToBuffer<const T extends string | readonly string[] = string>(
+    path: T,
+    opts?: fsSync.ReadFileSyncOptionsWithBuffer<
+      NodeJS.ArrayBufferView<ArrayBufferLike>
+    > | null
   ) {
+    if (typeof path !== "string") {
+      return fsSync.readFileSync(this.absPath(path), opts);
+    } else return fsSync.readFileSync(this.relPath(path), opts);
+  }
+  public async fileToBufferAsync<
+    const T extends string | readonly string[] = string
+  >(path: T, opts?: ReadFileAsyncOptions) {
+    if (typeof path !== "string") {
+      return await fsAsync.readFile(this.absPath(path), opts ?? null);
+    }
+    return await fsAsync.readFile(relative(this.cwd, path), opts ?? null);
+  }
+
+  public dirContainsDir<
+    const From extends string | readonly string[] = string,
+    const To extends string = string
+  >(readDir: From, targetDir: To, options?: ReadDirOptions) {
     return this.readDir(readDir, options)
       .filter(t => t.split(".").length === 1)
       .includes(targetDir);
   }
 
-  public rmFile<const FP extends string>(
+  public rmFile<const FP extends string | readonly string[] = string>(
     filePath: FP,
     options: RmOptions = {
       force: true,
@@ -76,10 +86,17 @@ export class FsAtomic extends FsBase {
     }
   ) {
     if (this.exists(filePath)) {
+      if (typeof filePath !=="string") {
+        if (this.isRootPathTargeted(this.absPath(filePath))) {
+          fsSync.rmSync(this.absPath(filePath), options);
+        } else {
+          fsSync.rmSync(this.absPath(filePath), options);
+        }
+      } else {
       if (this.isRootPathTargeted(filePath)) {
         fsSync.rmSync(resolve(join(this.cwd, filePath)), options);
       } else fsSync.rmSync(resolve(this.cwd, filePath), options);
-    } else return;
+    }} else return;
   }
   /**
    * Removes files and directories (modeled on the standard POSIX `rm` utility).

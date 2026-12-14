@@ -715,3 +715,8 @@ export type AppendFileSyncOpts =
       flag?: string | undefined;
       flush?: boolean | undefined;
     };
+
+export type ReadFileAsyncOptions = | NodeJS.BufferEncoding | null | {
+    encoding?: NodeJS.BufferEncoding | null | undefined;
+    flag?: OpenMode | undefined;
+}
