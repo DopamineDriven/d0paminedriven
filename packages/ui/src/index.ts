@@ -228,6 +228,8 @@ export { useMediaQuery } from "@/hooks/use-media-query";
 export { useResizeObserver } from "@/hooks/use-resize-observer";
 export { useResolvedTheme } from "@/hooks/use-resolved-theme";
 export { useScrollObserver } from "@/hooks/use-scroll-observer";
+export { useSelectionQuote } from "@/hooks/use-selection-quote";
+export type { QuotePayload, SelectorProps } from "@/hooks/use-selection-quote";
 export { useStateDeferred } from "@/hooks/use-state-deferred";
 export { useViewportDimensions } from "@/hooks/use-viewport-dimensions";
 

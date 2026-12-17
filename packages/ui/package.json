@@ -1,6 +1,6 @@
 {
   "name": "@d0paminedriven/ui",
-  "version": "4.0.0",
+  "version": "4.1.0",
   "description": "convenient ui helpers",
   "files": [
     "dist/**/*.{js,mjs,cjs,d.mts,d.ts,d.cts,css}"
