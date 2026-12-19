@@ -108,17 +108,20 @@ export class FsCore extends FsSize {
   };
   public readDotEnv(
     file: string | readonly string[],
-    toObj: true
+    toObj: true,
+    verbose: false
   ): {
     [k: string]: string;
   };
   public readDotEnv(
     file: string | readonly string[],
-    toObj: false
+    toObj: false,
+    verbose: boolean
   ): [string, string][];
   public readDotEnv<const T extends boolean = false>(
     file: string | readonly string[],
-    toObj = false as T
+    toObj = false as T,
+    verbose = false
   ) {
     if (!this.exists(file)) {
       throw new Error(`no .env found`);
@@ -138,8 +141,9 @@ export class FsCore extends FsSize {
           at = i;
         }
       }
+
       const [key, value] = [line.slice(0, at), line.slice(at + 1)];
-      console.log({ key, value });
+      if (verbose) console.log({ key, value });
       env.set(key, /^(["']).*\1$/.test(value) ? value.slice(1, -1) : value);
     }
     return toObj
