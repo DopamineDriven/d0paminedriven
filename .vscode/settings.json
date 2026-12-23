@@ -37,35 +37,16 @@
   "css.hover.documentation": true,
   "css.hover.references": true,
   "editor.bracketPairColorization.enabled": false,
-  "svg.preview.autoShow": false,
+  "github.copilot.enable": {
+    "*": false
+  },
+  "github.copilot.nextEditSuggestions.enabled": false,
   "js/ts.hover.maximumLength": 1000,
   "tailwindcss-intellisense.trace.server": "messages",
-  "svg.preview.disable": true,
-  "svg.preview.mode": "svg",
   "editor.defaultFormatter": "esbenp.prettier-vscode",
   "editor.suggest.showStatusBar": true,
-  "eslint.enable": true,
-  "eslint.useFlatConfig": true,
   "terminal.integrated.suggest.enabled": false,
-  "eslint.rules.customizations": [
-    {
-      "rule": "*",
-      "severity": "warn"
-    }
-  ],
-  "eslint.workingDirectories": [
-    {
-      "pattern": "apps/*/"
-    },
-    {
-      "pattern": "packages/*/"
-    },
-    {
-      "pattern": "tooling/*/"
-    }
-  ],
   "files.autoSave": "afterDelay",
-  "openInDefaultBrowser.run.openWithLocalHttpServer": false,
   "tailwindCSS.experimental.classRegex": [
     ["cva\\(([^)]*)\\)", "[\"'`]([^\"'`]*).*?[\"'`]"],
     ["cx\\(([^)]*)\\)", "(?:'|\"|`)([^']*)(?:'|\"|`)"]

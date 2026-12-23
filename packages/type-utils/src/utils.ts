@@ -1,7 +1,7 @@
 import type { ValidAsciiUnion } from "@/codes.ts";
 import type { ValidSymbolUnion } from "@/symbols.ts";
-import { asciiToSymbol, isValidAscii, validAscii } from "@/codes.ts";
-import { isValidSymbol, symbolToAscii, validSymbol } from "@/symbols.ts";
+import { asciiToSymbol, isValidAscii } from "@/codes.ts";
+import { isValidSymbol, symbolToAscii } from "@/symbols.ts";
 
 export type Unenumerate<T> = T extends (infer U)[] | readonly (infer U)[]
   ? U

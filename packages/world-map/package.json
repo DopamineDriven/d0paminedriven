@@ -1,0 +1,76 @@
+{
+  "name": "@d0paminedriven/world-map",
+  "version": "1.0.0",
+  "description": "convenient react-based world map",
+  "files": [
+    "dist/**/*.{js,mjs,cjs,d.mts,d.ts,d.cts,css}"
+  ],
+  "license": "MIT",
+  "sideEffects": false,
+  "type": "module",
+  "typesVersions": {
+    "*": {
+      "*": [
+        "dist/index.d.ts"
+      ],
+      "map": [
+        "dist/map/*.d.ts"
+      ]
+    }
+  },
+  "publishConfig": {
+    "access": "public",
+    "typesVersions": {
+      "*": {
+        "*": [
+          "dist/index.d.ts"
+        ],
+        "map": [
+          "dist/map/*.d.ts"
+        ]
+      }
+    }
+  },
+  "source": "src/index.ts",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": "./dist/index.js",
+    "./map/*": "./dist/map/*.js"
+  },
+  "scripts": {
+    "lint": "oxlint",
+    "dev": "pnpm build",
+    "typecheck": "tsc --noEmit",
+    "prebuild": "rm -rf dist",
+    "build": "tsdown",
+    "clean": "git clean -xdf dist node_modules",
+    "types": "tsc --emitDeclarationOnly",
+    "gen": "tsx src/services/gen.ts --gen exe"
+  },
+  "peerDependencies": {
+    "react": "catalog:react",
+    "react-dom": "catalog:react"
+  },
+  "devDependencies": {
+    "@d0paminedriven/fs": "catalog:dd",
+    "@d0paminedriven/oxlint": "workspace:*",
+    "@d0paminedriven/prettier-config": "workspace:*",
+    "@d0paminedriven/tsconfig": "workspace:*",
+    "@types/node": "catalog:node",
+    "@types/react": "catalog:react",
+    "@types/react-dom": "catalog:react",
+    "oxlint": "catalog:ox",
+    "prettier": "catalog:prettier",
+    "react": "catalog:react",
+    "react-dom": "catalog:react",
+    "rolldown": "catalog:rolldown",
+    "rolldown-plugin-dts": "catalog:rolldown",
+    "tsdown": "catalog:tsdown",
+    "tslib": "catalog:tslib",
+    "tsrs": "catalog:tsrs",
+    "tsx": "catalog:tsx",
+    "typescript": "catalog:ts"
+  },
+  "prettier": "@d0paminedriven/prettier-config"
+}

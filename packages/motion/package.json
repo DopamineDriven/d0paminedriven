@@ -99,7 +99,7 @@
     "lodash.throttle": "catalog:lodash",
     "motion": "catalog:motion",
     "motion-dom": "catalog:motion",
-    "motion-plus": "npm:@motionplus/core@^6.0.0",
+    "motion-plus": "catalog:motion",
     "motion-utils": "catalog:motion"
   },
   "devDependencies": {
