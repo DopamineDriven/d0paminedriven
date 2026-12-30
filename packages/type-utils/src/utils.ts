@@ -91,7 +91,7 @@ export type AtLeastOne<
   T,
   K extends keyof OnlyOptional<RTC<T>> = keyof OnlyOptional<RTC<T>>
 > = {
-  [P in K]: CTR<RTC<T>, P>;
+  [P in K]-?: CTR<RTC<T>, P>;
 }[K];
 
 export type IsExact<T, U> = [T] extends [U]
@@ -321,6 +321,65 @@ export type Repeater<
 > = RO extends true
   ? RepeatRO<T, Exclude<NumUnion<Max> | Max, NumUnion<Min>>>
   : Repeat<T, Exclude<NumUnion<Max> | Max, NumUnion<Min>>>;
+
+
+export type InclusiveRange<
+  Min extends number,
+  Max extends number
+> = Exclude<NumUnion<Max> | Max, NumUnion<Min>>;
+
+export type RangeUnion<
+  Min extends number,
+  Max extends number,
+  T extends number | string = number
+> = T extends string
+  ? `${InclusiveRange<Min, Max>}`
+  : InclusiveRange<Min, Max>;
+
+
+export type EitherOrientation<S extends string> =
+  S extends `${infer W}x${infer H}` ? S | `${H}x${W}` : never;
+
+export type BuildArray<N extends number, T extends unknown[] = []> =
+  T["length"] extends N ? T : BuildArray<N, [...T, unknown]>;
+
+
+export   type Pixels<S extends string, T extends unknown[] = []> =
+  S extends `${infer Digit extends number}${infer Rest}`
+    ? Pixels<Rest, [
+        ...T, ...T, ...T, ...T, ...T,
+        ...T, ...T, ...T, ...T, ...T,
+        ...BuildArray<Digit>
+      ]>
+    : T;
+
+export type GCD<A extends unknown[], B extends unknown[]> =
+  B extends []
+    ? A
+    : A extends [...B, ...infer R]
+      ? GCD<R, B>
+      : GCD<B, A>;
+
+export type DivideInteger<
+  N extends unknown[],
+  D extends unknown[],
+  Count extends unknown[] = []
+> = D extends []
+  ? never
+  : N extends [...D, ...infer R]
+    ? DivideInteger<R, D, [...Count, unknown]>
+    : Count["length"];
+
+export type ReducedRatio<W extends unknown[], H extends unknown[]> =
+  GCD<W, H> extends infer G extends unknown[]
+    ? [DivideInteger<W, G>, DivideInteger<H, G>] extends [
+        infer A extends number,
+        infer B extends number
+      ]
+      ? `${A}:${B}`
+      : never
+    : never;
+
 
 export type ValidSymbolMap<Q extends string = string> =
   Q extends ValidSymbolUnion
