@@ -26,6 +26,7 @@ export type {
   OnlyRequired,
   Pixels,
   RangeUnion,
+  RangeUnionBy,
   ReducedRatio,
   Repeat,
   RepeatRO,
@@ -35,11 +36,13 @@ export type {
   Rm,
   SerializeBigInt,
   Signals,
+  SteppedRange,
   TCN,
   UTR,
   Unenumerate,
   ValidAsciiMap,
   ValidSymbolMap,
+  WalkRange,
   Without,
   XOR
 } from "@/utils.ts";

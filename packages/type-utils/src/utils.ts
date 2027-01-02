@@ -45,7 +45,7 @@ export type Include<T, U extends T> = Exclude<T, Exclude<T, U>>;
 export type XOR<T, U> =
   [T, U] extends [object, object]
     ? ((Without<T, U> & U) | (Without<U, T> & T))
-    : T | U
+    : T | U;
 
 // xor from prisma
 // type Without<T, U> = { [P in Exclude<keyof T, keyof U>]?: never; };
@@ -147,7 +147,6 @@ export type OnlyOptional<T> = {
 export type OnlyRequired<T> = {
   [K in keyof T as IsOptional<T, K> extends false ? K : never]: T[K];
 };
-
 
 /**
  * Expect that the thing passed to Expect<T> is true.
@@ -322,43 +321,99 @@ export type Repeater<
   ? RepeatRO<T, Exclude<NumUnion<Max> | Max, NumUnion<Min>>>
   : Repeat<T, Exclude<NumUnion<Max> | Max, NumUnion<Min>>>;
 
-
-export type InclusiveRange<
-  Min extends number,
-  Max extends number
-> = Exclude<NumUnion<Max> | Max, NumUnion<Min>>;
+export type InclusiveRange<Min extends number, Max extends number> = Exclude<
+  NumUnion<Max> | Max,
+  NumUnion<Min>
+>;
 
 export type RangeUnion<
   Min extends number,
   Max extends number,
   T extends number | string = number
-> = T extends string
-  ? `${InclusiveRange<Min, Max>}`
-  : InclusiveRange<Min, Max>;
+> = T extends string ? `${InclusiveRange<Min, Max>}` : InclusiveRange<Min, Max>;
 
+export type WalkRange<
+  Current extends unknown[],
+  Max extends number,
+  Step extends unknown[],
+  Values extends number = never
+> = `${Max}` extends keyof Current
+  ? Values
+  : WalkRange<[...Current, ...Step], Max, Step, Values | Current["length"]>;
+
+export type SteppedRange<
+  Min extends number,
+  Max extends number,
+  Step extends number,
+  T extends number | string
+> = Step extends 0
+  ? never
+  : WalkRange<
+        Repeat<unknown, Min>,
+        Max,
+        Repeat<unknown, Step>
+      > extends infer N extends number
+    ? T extends string
+      ? `${N}`
+      : N
+    : never;
+/**
+ * generic args
+ *
+ * (1) min &rarr; `Min`
+ *
+ * (2) max &rarr; `Max`
+ *
+ * (3) StepOrType &rarr; increment by this val throughout defined range: eg, `10` for min 10, max 50 &rarr; 10 | 20 | 30 | 40 | 50
+ *
+ * (4) the type, `T` &rarr; `string | number`
+ *
+ * `RangeUnionBy<Min, Max, StepOrType, T>`
+ */
+export type RangeUnionBy<
+  Min extends number,
+  Max extends number,
+  StepOrType extends number | string = 1,
+  T extends number | string = number
+> = StepOrType extends number
+  ? SteppedRange<Min, Max, number extends StepOrType ? 1 : StepOrType, T>
+  : SteppedRange<Min, Max, 1, string>;
 
 export type EitherOrientation<S extends string> =
   S extends `${infer W}x${infer H}` ? S | `${H}x${W}` : never;
 
-export type BuildArray<N extends number, T extends unknown[] = []> =
-  T["length"] extends N ? T : BuildArray<N, [...T, unknown]>;
+export type BuildArray<
+  N extends number,
+  T extends unknown[] = []
+> = T["length"] extends N ? T : BuildArray<N, [...T, unknown]>;
 
-
-export   type Pixels<S extends string, T extends unknown[] = []> =
-  S extends `${infer Digit extends number}${infer Rest}`
-    ? Pixels<Rest, [
-        ...T, ...T, ...T, ...T, ...T,
-        ...T, ...T, ...T, ...T, ...T,
+export type Pixels<
+  S extends string,
+  T extends unknown[] = []
+> = S extends `${infer Digit extends number}${infer Rest}`
+  ? Pixels<
+      Rest,
+      [
+        ...T,
+        ...T,
+        ...T,
+        ...T,
+        ...T,
+        ...T,
+        ...T,
+        ...T,
+        ...T,
+        ...T,
         ...BuildArray<Digit>
-      ]>
-    : T;
+      ]
+    >
+  : T;
 
-export type GCD<A extends unknown[], B extends unknown[]> =
-  B extends []
-    ? A
-    : A extends [...B, ...infer R]
-      ? GCD<R, B>
-      : GCD<B, A>;
+export type GCD<A extends unknown[], B extends unknown[]> = B extends []
+  ? A
+  : A extends [...B, ...infer R]
+    ? GCD<R, B>
+    : GCD<B, A>;
 
 export type DivideInteger<
   N extends unknown[],
@@ -379,7 +434,6 @@ export type ReducedRatio<W extends unknown[], H extends unknown[]> =
       ? `${A}:${B}`
       : never
     : never;
-
 
 export type ValidSymbolMap<Q extends string = string> =
   Q extends ValidSymbolUnion
@@ -405,4 +459,3 @@ export function asciiEpimer(s: string | number) {
   else if (typeof s === "number" && isValidAscii(s)) return asciiToSymbol[s];
   else throw new Error(`invalid symbol or code input ${s}`);
 }
-
